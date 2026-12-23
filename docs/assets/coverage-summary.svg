@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="385" viewBox="0 0 960 385" role="img" aria-labelledby="title desc">
+<title id="title">Hierarchical ATPG coverage</title><desc id="desc">Weighted FC and TC from checked-in reports. SA uses 14 blocks; LOC and LOS use 11 blocks.</desc>
+<rect width="100%" height="100%" rx="16" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#0f172a">
+<text x="30" y="38" font-size="24" fill="#0f172a" font-weight="bold">Hierarchical ATPG coverage</text>
+<text x="30" y="64" font-size="14" fill="#475569" font-weight="normal">Weighted by fault counts | SA: 14 blocks; LOC / LOS: 11 blocks</text>
+<text x="30" y="129" font-size="18" fill="#0f172a" font-weight="bold">SA</text>
+<rect x="130" y="107" width="650" height="18" rx="4" fill="#e2e8f0"/>
+<rect x="130" y="107" width="643.992" height="18" rx="4" fill="#2563eb"/>
+<text x="795" y="121" font-size="14" fill="#2563eb" font-weight="normal">FC 99.076%</text>
+<rect x="130" y="133" width="650" height="18" rx="4" fill="#e2e8f0"/>
+<rect x="130" y="133" width="649.736" height="18" rx="4" fill="#0d9488"/>
+<text x="795" y="147" font-size="14" fill="#0d9488" font-weight="normal">TC 99.959%</text>
+<text x="30" y="209" font-size="18" fill="#0f172a" font-weight="bold">LOC</text>
+<rect x="130" y="187" width="650" height="18" rx="4" fill="#e2e8f0"/>
+<rect x="130" y="187" width="285.939" height="18" rx="4" fill="#2563eb"/>
+<text x="795" y="201" font-size="14" fill="#2563eb" font-weight="normal">FC 43.991%</text>
+<rect x="130" y="213" width="650" height="18" rx="4" fill="#e2e8f0"/>
+<rect x="130" y="213" width="617.715" height="18" rx="4" fill="#0d9488"/>
+<text x="795" y="227" font-size="14" fill="#0d9488" font-weight="normal">TC 95.033%</text>
+<text x="30" y="289" font-size="18" fill="#0f172a" font-weight="bold">LOS</text>
+<rect x="130" y="267" width="650" height="18" rx="4" fill="#e2e8f0"/>
+<rect x="130" y="267" width="460.677" height="18" rx="4" fill="#2563eb"/>
+<text x="795" y="281" font-size="14" fill="#2563eb" font-weight="normal">FC 70.873%</text>
+<rect x="130" y="293" width="650" height="18" rx="4" fill="#e2e8f0"/>
+<rect x="130" y="293" width="650.000" height="18" rx="4" fill="#0d9488"/>
+<text x="795" y="307" font-size="14" fill="#0d9488" font-weight="normal">TC 100.000%</text>
+<text x="130" y="356" font-size="13" fill="#475569" font-weight="normal">FC = detected / structural eligible; TC excludes proven redundant faults.</text>
+</g></svg>

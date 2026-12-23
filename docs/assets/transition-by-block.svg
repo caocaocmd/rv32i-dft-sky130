@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="780" viewBox="0 0 1080 780" role="img" aria-labelledby="title desc">
+<title id="title">Transition fault coverage by block</title><desc id="desc">LOC and LOS fault coverage comparison for all 11 scan blocks, sorted by FC improvement.</desc>
+<rect width="100%" height="100%" rx="16" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#0f172a">
+<text x="30" y="38" font-size="24" fill="#0f172a" font-weight="bold">Transition FC: LOC vs LOS</text>
+<text x="30" y="65" font-size="14" fill="#475569" font-weight="normal">Same 11 blocks | bars: FC (%) | right: gain in percentage points</text>
+<text x="300" y="92" font-size="14" fill="#64748b" font-weight="normal">LOC</text>
+<text x="370" y="92" font-size="14" fill="#2563eb" font-weight="normal">LOS</text>
+<text x="30" y="135" font-size="14" fill="#0f172a" font-weight="normal">fail_table</text>
+<rect x="240" y="115" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="115" width="160.619" height="14" rx="3" fill="#64748b"/>
+<text x="835" y="127" font-size="12" fill="#64748b" font-weight="normal">27.693%</text>
+<rect x="240" y="135" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="135" width="511.456" height="14" rx="3" fill="#2563eb"/>
+<text x="835" y="147" font-size="12" fill="#2563eb" font-weight="normal">88.182%</text>
+<text x="940" y="137" font-size="15" fill="#0d9488" font-weight="bold">+60.489 pp</text>
+<text x="30" y="190" font-size="14" fill="#0f172a" font-weight="normal">bisr_word_router</text>
+<rect x="240" y="170" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="170" width="22.289" height="14" rx="3" fill="#64748b"/>
+<text x="835" y="182" font-size="12" fill="#64748b" font-weight="normal">3.843%</text>
+<rect x="240" y="190" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="190" width="236.640" height="14" rx="3" fill="#2563eb"/>
+<text x="835" y="202" font-size="12" fill="#2563eb" font-weight="normal">40.800%</text>
+<text x="940" y="192" font-size="15" fill="#0d9488" font-weight="bold">+36.957 pp</text>
+<text x="30" y="245" font-size="14" fill="#0f172a" font-weight="normal">rv32i_csr</text>
+<rect x="240" y="225" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="225" width="219.344" height="14" rx="3" fill="#64748b"/>
+<text x="835" y="237" font-size="12" fill="#64748b" font-weight="normal">37.818%</text>
+<rect x="240" y="245" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="245" width="375.649" height="14" rx="3" fill="#2563eb"/>
+<text x="835" y="257" font-size="12" fill="#2563eb" font-weight="normal">64.767%</text>
+<text x="940" y="247" font-size="15" fill="#0d9488" font-weight="bold">+26.948 pp</text>
+<text x="30" y="300" font-size="14" fill="#0f172a" font-weight="normal">bira</text>
+<rect x="240" y="280" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="280" width="326.325" height="14" rx="3" fill="#64748b"/>
+<text x="835" y="292" font-size="12" fill="#64748b" font-weight="normal">56.263%</text>
+<rect x="240" y="300" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="300" width="473.094" height="14" rx="3" fill="#2563eb"/>
+<text x="835" y="312" font-size="12" fill="#2563eb" font-weight="normal">81.568%</text>
+<text x="940" y="302" font-size="15" fill="#0d9488" font-weight="bold">+25.305 pp</text>
+<text x="30" y="355" font-size="14" fill="#0f172a" font-weight="normal">pmbist_collect</text>
+<rect x="240" y="335" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="335" width="360.673" height="14" rx="3" fill="#64748b"/>
+<text x="835" y="347" font-size="12" fill="#64748b" font-weight="normal">62.185%</text>
+<rect x="240" y="355" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="355" width="506.218" height="14" rx="3" fill="#2563eb"/>
+<text x="835" y="367" font-size="12" fill="#2563eb" font-weight="normal">87.279%</text>
+<text x="940" y="357" font-size="15" fill="#0d9488" font-weight="bold">+25.094 pp</text>
+<text x="30" y="410" font-size="14" fill="#0f172a" font-weight="normal">rv32i_uart</text>
+<rect x="240" y="390" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="390" width="414.166" height="14" rx="3" fill="#64748b"/>
+<text x="835" y="402" font-size="12" fill="#64748b" font-weight="normal">71.408%</text>
+<rect x="240" y="410" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="410" width="519.141" height="14" rx="3" fill="#2563eb"/>
+<text x="835" y="422" font-size="12" fill="#2563eb" font-weight="normal">89.507%</text>
+<text x="940" y="412" font-size="15" fill="#0d9488" font-weight="bold">+18.099 pp</text>
+<text x="30" y="465" font-size="14" fill="#0f172a" font-weight="normal">rv32i_fetch_bpu</text>
+<rect x="240" y="445" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="445" width="389.772" height="14" rx="3" fill="#64748b"/>
+<text x="835" y="457" font-size="12" fill="#64748b" font-weight="normal">67.202%</text>
+<rect x="240" y="465" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="465" width="466.535" height="14" rx="3" fill="#2563eb"/>
+<text x="835" y="477" font-size="12" fill="#2563eb" font-weight="normal">80.437%</text>
+<text x="940" y="467" font-size="15" fill="#0d9488" font-weight="bold">+13.235 pp</text>
+<text x="30" y="520" font-size="14" fill="#0f172a" font-weight="normal">jtag_tap_fsm</text>
+<rect x="240" y="500" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="500" width="423.243" height="14" rx="3" fill="#64748b"/>
+<text x="835" y="512" font-size="12" fill="#64748b" font-weight="normal">72.973%</text>
+<rect x="240" y="520" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="520" width="458.513" height="14" rx="3" fill="#2563eb"/>
+<text x="835" y="532" font-size="12" fill="#2563eb" font-weight="normal">79.054%</text>
+<text x="940" y="522" font-size="15" fill="#0d9488" font-weight="bold">+6.081 pp</text>
+<text x="30" y="575" font-size="14" fill="#0f172a" font-weight="normal">rv32i_trap_ctrl</text>
+<rect x="240" y="555" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="555" width="348.673" height="14" rx="3" fill="#64748b"/>
+<text x="835" y="567" font-size="12" fill="#64748b" font-weight="normal">60.116%</text>
+<rect x="240" y="575" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="575" width="374.639" height="14" rx="3" fill="#2563eb"/>
+<text x="835" y="587" font-size="12" fill="#2563eb" font-weight="normal">64.593%</text>
+<text x="940" y="577" font-size="15" fill="#0d9488" font-weight="bold">+4.476 pp</text>
+<text x="30" y="630" font-size="14" fill="#0f172a" font-weight="normal">scanctrl_cdc</text>
+<rect x="240" y="610" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="610" width="441.902" height="14" rx="3" fill="#64748b"/>
+<text x="835" y="622" font-size="12" fill="#64748b" font-weight="normal">76.190%</text>
+<rect x="240" y="630" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="630" width="464.348" height="14" rx="3" fill="#2563eb"/>
+<text x="835" y="642" font-size="12" fill="#2563eb" font-weight="normal">80.060%</text>
+<text x="940" y="632" font-size="15" fill="#0d9488" font-weight="bold">+3.869 pp</text>
+<text x="30" y="685" font-size="14" fill="#0f172a" font-weight="normal">rv32i_lsu</text>
+<rect x="240" y="665" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="665" width="361.752" height="14" rx="3" fill="#64748b"/>
+<text x="835" y="677" font-size="12" fill="#64748b" font-weight="normal">62.371%</text>
+<rect x="240" y="685" width="580" height="14" rx="3" fill="#e2e8f0"/>
+<rect x="240" y="685" width="383.577" height="14" rx="3" fill="#2563eb"/>
+<text x="835" y="697" font-size="12" fill="#2563eb" font-weight="normal">66.134%</text>
+<text x="940" y="687" font-size="15" fill="#0d9488" font-weight="bold">+3.763 pp</text>
+<text x="30" y="755" font-size="13" fill="#475569" font-weight="normal">Source: atpg/reports/tr/*_coverage.rpt and atpg/reports/los/*_coverage.rpt</text>
+</g></svg>
