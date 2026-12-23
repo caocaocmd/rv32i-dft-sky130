@@ -7,7 +7,7 @@ Open-source DFT flow for `rv32i_core_bayes` and Sky130 SRAM BISR/MBIST using Yos
 - **Transition LOC (11 scan blocks)**: 43.991% FC / 95.033% TC (1,927 compacted vectors)
 - **Transition LOS (11 scan blocks)**: 70.873% FC / 100.000% TC (+26.883% FC over LOC; 2,267 compacted vectors)
 - **Scope**: 100% TC applies per block under each fault model and exclusion policy, not flat full-chip 100% FC.
-- **Patterns**: `--export-patterns` writes pre-compaction `raw_vectors`, while `.rpt` reports compacted `vector_count`. Full patterns are packaged separately in `rv32i-dft-sky130-patterns.zip` (Releases).
+- **Patterns**: `--export-patterns` writes pre-compaction `raw_vectors`, while `.rpt` reports compacted `vector_count`. Full patterns are available in [rv32i-dft-sky130-patterns.zip](atpg/patterns/rv32i-dft-sky130-patterns.zip).
 
 ## Documentation
 - [Architecture](docs/architecture.md) | [Reproduce](docs/reproduce.md) | [Limitations](docs/limitations.md) | [LICENSE](LICENSE)
