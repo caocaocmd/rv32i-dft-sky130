@@ -1,0 +1,371 @@
+faultflow coverage report for bisr_word_router
+fault_model:         transition
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    6134
+structural_eligible: 5152
+denominator:         516
+detected:            198
+undetected:          318
+redundant:           4636
+collapsed:           0
+excluded_blackbox:   0
+excluded_clock:      326
+excluded_reset:      8
+excluded_scan:       648
+excluded_scan_internal:640
+excluded_scan_chain:8
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 318
+fault_coverage_%:    3.843
+test_coverage_%:     38.372
+coverage_percent:    38.372
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        6
+atpg_seconds:        58.919
+fault_sim_seconds:   69.656
+total_sim_seconds:   158.136
+atpg_terminal:       MAX_ROUNDS
+atpg_rounds:         5
+atpg_sat:            362
+atpg_unsat:          4892
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       263
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          False
+
+coverage gap by reason:
+  collapsed: 0
+  excluded: 1630
+  proven_redundant: 4636
+  structurally_unresolved: 318
+
+undetected faults:
+- id=487 net=243 name=scan_out_0 type=str site=net:243:stem reason=structurally_unresolved
+- id=488 net=243 name=scan_out_0 type=stf site=net:243:stem reason=structurally_unresolved
+- id=491 net=245 name=spare[1] type=str site=net:245:stem reason=structurally_unresolved
+- id=492 net=245 name=spare[1] type=stf site=net:245:stem reason=structurally_unresolved
+- id=507 net=253 name=spare[2] type=str site=net:253:stem reason=structurally_unresolved
+- id=508 net=253 name=spare[2] type=stf site=net:253:stem reason=structurally_unresolved
+- id=509 net=254 name=spare[3] type=str site=net:254:stem reason=structurally_unresolved
+- id=510 net=254 name=spare[3] type=stf site=net:254:stem reason=structurally_unresolved
+- id=517 net=258 name=spare[0] type=str site=net:258:stem reason=structurally_unresolved
+- id=518 net=258 name=spare[0] type=stf site=net:258:stem reason=structurally_unresolved
+- id=519 net=259 name=spare[1] type=str site=net:259:stem reason=structurally_unresolved
+- id=520 net=259 name=spare[1] type=stf site=net:259:stem reason=structurally_unresolved
+- id=523 net=261 name=spare[2] type=str site=net:261:stem reason=structurally_unresolved
+- id=524 net=261 name=spare[2] type=stf site=net:261:stem reason=structurally_unresolved
+- id=525 net=262 name=spare[3] type=str site=net:262:stem reason=structurally_unresolved
+- id=526 net=262 name=spare[3] type=stf site=net:262:stem reason=structurally_unresolved
+- id=531 net=265 name=spare[0] type=str site=net:265:stem reason=structurally_unresolved
+- id=532 net=265 name=spare[0] type=stf site=net:265:stem reason=structurally_unresolved
+- id=533 net=266 name=spare[1] type=str site=net:266:stem reason=structurally_unresolved
+- id=534 net=266 name=spare[1] type=stf site=net:266:stem reason=structurally_unresolved
+- id=537 net=268 name=spare[2] type=str site=net:268:stem reason=structurally_unresolved
+- id=538 net=268 name=spare[2] type=stf site=net:268:stem reason=structurally_unresolved
+- id=539 net=269 name=spare[3] type=str site=net:269:stem reason=structurally_unresolved
+- id=540 net=269 name=spare[3] type=stf site=net:269:stem reason=structurally_unresolved
+- id=553 net=276 name=spare[0] type=str site=net:276:stem reason=structurally_unresolved
+- id=554 net=276 name=spare[0] type=stf site=net:276:stem reason=structurally_unresolved
+- id=555 net=277 name=spare[1] type=str site=net:277:stem reason=structurally_unresolved
+- id=556 net=277 name=spare[1] type=stf site=net:277:stem reason=structurally_unresolved
+- id=559 net=279 name=spare[2] type=str site=net:279:stem reason=structurally_unresolved
+- id=560 net=279 name=spare[2] type=stf site=net:279:stem reason=structurally_unresolved
+- id=561 net=280 name=spare[3] type=str site=net:280:stem reason=structurally_unresolved
+- id=562 net=280 name=spare[3] type=stf site=net:280:stem reason=structurally_unresolved
+- id=567 net=283 name=spare[0] type=str site=net:283:stem reason=structurally_unresolved
+- id=568 net=283 name=spare[0] type=stf site=net:283:stem reason=structurally_unresolved
+- id=569 net=284 name=spare[1] type=str site=net:284:stem reason=structurally_unresolved
+- id=570 net=284 name=spare[1] type=stf site=net:284:stem reason=structurally_unresolved
+- id=573 net=286 name=spare[2] type=str site=net:286:stem reason=structurally_unresolved
+- id=574 net=286 name=spare[2] type=stf site=net:286:stem reason=structurally_unresolved
+- id=575 net=287 name=spare[3] type=str site=net:287:stem reason=structurally_unresolved
+- id=576 net=287 name=spare[3] type=stf site=net:287:stem reason=structurally_unresolved
+- id=607 net=303 name=spare[0] type=str site=net:303:stem reason=structurally_unresolved
+- id=608 net=303 name=spare[0] type=stf site=net:303:stem reason=structurally_unresolved
+- id=611 net=305 name=spare[1] type=str site=net:305:stem reason=structurally_unresolved
+- id=612 net=305 name=spare[1] type=stf site=net:305:stem reason=structurally_unresolved
+- id=615 net=307 name=spare[2] type=str site=net:307:stem reason=structurally_unresolved
+- id=616 net=307 name=spare[2] type=stf site=net:307:stem reason=structurally_unresolved
+- id=619 net=309 name=spare[3] type=str site=net:309:stem reason=structurally_unresolved
+- id=620 net=309 name=spare[3] type=stf site=net:309:stem reason=structurally_unresolved
+- id=625 net=312 name=spare[0] type=str site=net:312:stem reason=structurally_unresolved
+- id=626 net=312 name=spare[0] type=stf site=net:312:stem reason=structurally_unresolved
+- id=629 net=314 name=spare[1] type=str site=net:314:stem reason=structurally_unresolved
+- id=630 net=314 name=spare[1] type=stf site=net:314:stem reason=structurally_unresolved
+- id=633 net=316 name=spare[2] type=str site=net:316:stem reason=structurally_unresolved
+- id=634 net=316 name=spare[2] type=stf site=net:316:stem reason=structurally_unresolved
+- id=637 net=318 name=spare[3] type=str site=net:318:stem reason=structurally_unresolved
+- id=638 net=318 name=spare[3] type=stf site=net:318:stem reason=structurally_unresolved
+- id=643 net=321 name=spare[0] type=str site=net:321:stem reason=structurally_unresolved
+- id=644 net=321 name=spare[0] type=stf site=net:321:stem reason=structurally_unresolved
+- id=647 net=323 name=spare[1] type=str site=net:323:stem reason=structurally_unresolved
+- id=648 net=323 name=spare[1] type=stf site=net:323:stem reason=structurally_unresolved
+- id=651 net=325 name=spare[2] type=str site=net:325:stem reason=structurally_unresolved
+- id=652 net=325 name=spare[2] type=stf site=net:325:stem reason=structurally_unresolved
+- id=655 net=327 name=spare[3] type=str site=net:327:stem reason=structurally_unresolved
+- id=656 net=327 name=spare[3] type=stf site=net:327:stem reason=structurally_unresolved
+- id=663 net=331 name=spare[0] type=str site=net:331:stem reason=structurally_unresolved
+- id=664 net=331 name=spare[0] type=stf site=net:331:stem reason=structurally_unresolved
+- id=667 net=333 name=spare[1] type=str site=net:333:stem reason=structurally_unresolved
+- id=668 net=333 name=spare[1] type=stf site=net:333:stem reason=structurally_unresolved
+- id=671 net=335 name=spare[2] type=str site=net:335:stem reason=structurally_unresolved
+- id=672 net=335 name=spare[2] type=stf site=net:335:stem reason=structurally_unresolved
+- id=675 net=337 name=spare[3] type=str site=net:337:stem reason=structurally_unresolved
+- id=676 net=337 name=spare[3] type=stf site=net:337:stem reason=structurally_unresolved
+- id=681 net=340 name=spare[0] type=str site=net:340:stem reason=structurally_unresolved
+- id=682 net=340 name=spare[0] type=stf site=net:340:stem reason=structurally_unresolved
+- id=685 net=342 name=spare[1] type=str site=net:342:stem reason=structurally_unresolved
+- id=686 net=342 name=spare[1] type=stf site=net:342:stem reason=structurally_unresolved
+- id=689 net=344 name=spare[2] type=str site=net:344:stem reason=structurally_unresolved
+- id=690 net=344 name=spare[2] type=stf site=net:344:stem reason=structurally_unresolved
+- id=693 net=346 name=spare[3] type=str site=net:346:stem reason=structurally_unresolved
+- id=694 net=346 name=spare[3] type=stf site=net:346:stem reason=structurally_unresolved
+- id=699 net=349 name=spare[0] type=str site=net:349:stem reason=structurally_unresolved
+- id=700 net=349 name=spare[0] type=stf site=net:349:stem reason=structurally_unresolved
+- id=703 net=351 name=spare[1] type=str site=net:351:stem reason=structurally_unresolved
+- id=704 net=351 name=spare[1] type=stf site=net:351:stem reason=structurally_unresolved
+- id=707 net=353 name=spare[2] type=str site=net:353:stem reason=structurally_unresolved
+- id=708 net=353 name=spare[2] type=stf site=net:353:stem reason=structurally_unresolved
+- id=711 net=355 name=spare[3] type=str site=net:355:stem reason=structurally_unresolved
+- id=712 net=355 name=spare[3] type=stf site=net:355:stem reason=structurally_unresolved
+- id=717 net=358 name=spare[0] type=str site=net:358:stem reason=structurally_unresolved
+- id=718 net=358 name=spare[0] type=stf site=net:358:stem reason=structurally_unresolved
+- id=721 net=360 name=spare[1] type=str site=net:360:stem reason=structurally_unresolved
+- id=722 net=360 name=spare[1] type=stf site=net:360:stem reason=structurally_unresolved
+- id=725 net=362 name=spare[2] type=str site=net:362:stem reason=structurally_unresolved
+- id=726 net=362 name=spare[2] type=stf site=net:362:stem reason=structurally_unresolved
+- id=729 net=364 name=spare[3] type=str site=net:364:stem reason=structurally_unresolved
+- id=730 net=364 name=spare[3] type=stf site=net:364:stem reason=structurally_unresolved
+- id=735 net=367 name=spare[0] type=str site=net:367:stem reason=structurally_unresolved
+- id=736 net=367 name=spare[0] type=stf site=net:367:stem reason=structurally_unresolved
+- id=739 net=369 name=spare[1] type=str site=net:369:stem reason=structurally_unresolved
+- id=740 net=369 name=spare[1] type=stf site=net:369:stem reason=structurally_unresolved
+- id=743 net=371 name=scan_out_2 type=str site=net:371:stem reason=structurally_unresolved
+- id=744 net=371 name=scan_out_2 type=stf site=net:371:stem reason=structurally_unresolved
+- id=747 net=373 name=spare[3] type=str site=net:373:stem reason=structurally_unresolved
+- id=748 net=373 name=spare[3] type=stf site=net:373:stem reason=structurally_unresolved
+- id=753 net=376 name=spare[0] type=str site=net:376:stem reason=structurally_unresolved
+- id=754 net=376 name=spare[0] type=stf site=net:376:stem reason=structurally_unresolved
+- id=757 net=378 name=spare[1] type=str site=net:378:stem reason=structurally_unresolved
+- id=758 net=378 name=spare[1] type=stf site=net:378:stem reason=structurally_unresolved
+- id=761 net=380 name=spare[2] type=str site=net:380:stem reason=structurally_unresolved
+- id=762 net=380 name=spare[2] type=stf site=net:380:stem reason=structurally_unresolved
+- id=765 net=382 name=spare[3] type=str site=net:382:stem reason=structurally_unresolved
+- id=766 net=382 name=spare[3] type=stf site=net:382:stem reason=structurally_unresolved
+- id=771 net=385 name=spare[0] type=str site=net:385:stem reason=structurally_unresolved
+- id=772 net=385 name=spare[0] type=stf site=net:385:stem reason=structurally_unresolved
+- id=775 net=387 name=spare[1] type=str site=net:387:stem reason=structurally_unresolved
+- id=776 net=387 name=spare[1] type=stf site=net:387:stem reason=structurally_unresolved
+- id=779 net=389 name=spare[2] type=str site=net:389:stem reason=structurally_unresolved
+- id=780 net=389 name=spare[2] type=stf site=net:389:stem reason=structurally_unresolved
+- id=783 net=391 name=spare[3] type=str site=net:391:stem reason=structurally_unresolved
+- id=784 net=391 name=spare[3] type=stf site=net:391:stem reason=structurally_unresolved
+- id=789 net=394 name=spare[0] type=str site=net:394:stem reason=structurally_unresolved
+- id=790 net=394 name=spare[0] type=stf site=net:394:stem reason=structurally_unresolved
+- id=793 net=396 name=spare[1] type=str site=net:396:stem reason=structurally_unresolved
+- id=794 net=396 name=spare[1] type=stf site=net:396:stem reason=structurally_unresolved
+- id=797 net=398 name=spare[2] type=str site=net:398:stem reason=structurally_unresolved
+- id=798 net=398 name=spare[2] type=stf site=net:398:stem reason=structurally_unresolved
+- id=801 net=400 name=spare[3] type=str site=net:400:stem reason=structurally_unresolved
+- id=802 net=400 name=spare[3] type=stf site=net:400:stem reason=structurally_unresolved
+- id=807 net=403 name=spare[0] type=str site=net:403:stem reason=structurally_unresolved
+- id=808 net=403 name=spare[0] type=stf site=net:403:stem reason=structurally_unresolved
+- id=811 net=405 name=spare[1] type=str site=net:405:stem reason=structurally_unresolved
+- id=812 net=405 name=spare[1] type=stf site=net:405:stem reason=structurally_unresolved
+- id=815 net=407 name=spare[2] type=str site=net:407:stem reason=structurally_unresolved
+- id=816 net=407 name=spare[2] type=stf site=net:407:stem reason=structurally_unresolved
+- id=819 net=409 name=spare[3] type=str site=net:409:stem reason=structurally_unresolved
+- id=820 net=409 name=spare[3] type=stf site=net:409:stem reason=structurally_unresolved
+- id=825 net=412 name=spare[0] type=str site=net:412:stem reason=structurally_unresolved
+- id=826 net=412 name=spare[0] type=stf site=net:412:stem reason=structurally_unresolved
+- id=829 net=414 name=spare[1] type=str site=net:414:stem reason=structurally_unresolved
+- id=830 net=414 name=spare[1] type=stf site=net:414:stem reason=structurally_unresolved
+- id=833 net=416 name=spare[2] type=str site=net:416:stem reason=structurally_unresolved
+- id=834 net=416 name=spare[2] type=stf site=net:416:stem reason=structurally_unresolved
+- id=837 net=418 name=spare[3] type=str site=net:418:stem reason=structurally_unresolved
+- id=838 net=418 name=spare[3] type=stf site=net:418:stem reason=structurally_unresolved
+- id=847 net=423 name=spare[0] type=str site=net:423:stem reason=structurally_unresolved
+- id=848 net=423 name=spare[0] type=stf site=net:423:stem reason=structurally_unresolved
+- id=851 net=425 name=scan_out_1 type=str site=net:425:stem reason=structurally_unresolved
+- id=852 net=425 name=scan_out_1 type=stf site=net:425:stem reason=structurally_unresolved
+- id=855 net=427 name=spare[2] type=str site=net:427:stem reason=structurally_unresolved
+- id=856 net=427 name=spare[2] type=stf site=net:427:stem reason=structurally_unresolved
+- id=859 net=429 name=spare[3] type=str site=net:429:stem reason=structurally_unresolved
+- id=860 net=429 name=spare[3] type=stf site=net:429:stem reason=structurally_unresolved
+- id=865 net=432 name=spare[0] type=str site=net:432:stem reason=structurally_unresolved
+- id=866 net=432 name=spare[0] type=stf site=net:432:stem reason=structurally_unresolved
+- id=869 net=434 name=spare[1] type=str site=net:434:stem reason=structurally_unresolved
+- id=870 net=434 name=spare[1] type=stf site=net:434:stem reason=structurally_unresolved
+- id=873 net=436 name=spare[2] type=str site=net:436:stem reason=structurally_unresolved
+- id=874 net=436 name=spare[2] type=stf site=net:436:stem reason=structurally_unresolved
+- id=877 net=438 name=spare[3] type=str site=net:438:stem reason=structurally_unresolved
+- id=878 net=438 name=spare[3] type=stf site=net:438:stem reason=structurally_unresolved
+- id=883 net=441 name=spare[0] type=str site=net:441:stem reason=structurally_unresolved
+- id=884 net=441 name=spare[0] type=stf site=net:441:stem reason=structurally_unresolved
+- id=887 net=443 name=spare[1] type=str site=net:443:stem reason=structurally_unresolved
+- id=888 net=443 name=spare[1] type=stf site=net:443:stem reason=structurally_unresolved
+- id=891 net=445 name=spare[2] type=str site=net:445:stem reason=structurally_unresolved
+- id=892 net=445 name=spare[2] type=stf site=net:445:stem reason=structurally_unresolved
+- id=895 net=447 name=spare[3] type=str site=net:447:stem reason=structurally_unresolved
+- id=896 net=447 name=spare[3] type=stf site=net:447:stem reason=structurally_unresolved
+- id=901 net=450 name=spare[0] type=str site=net:450:stem reason=structurally_unresolved
+- id=902 net=450 name=spare[0] type=stf site=net:450:stem reason=structurally_unresolved
+- id=905 net=452 name=spare[1] type=str site=net:452:stem reason=structurally_unresolved
+- id=906 net=452 name=spare[1] type=stf site=net:452:stem reason=structurally_unresolved
+- id=909 net=454 name=spare[2] type=str site=net:454:stem reason=structurally_unresolved
+- id=910 net=454 name=spare[2] type=stf site=net:454:stem reason=structurally_unresolved
+- id=913 net=456 name=spare[3] type=str site=net:456:stem reason=structurally_unresolved
+- id=914 net=456 name=spare[3] type=stf site=net:456:stem reason=structurally_unresolved
+- id=919 net=459 name=spare[0] type=str site=net:459:stem reason=structurally_unresolved
+- id=920 net=459 name=spare[0] type=stf site=net:459:stem reason=structurally_unresolved
+- id=923 net=461 name=spare[1] type=str site=net:461:stem reason=structurally_unresolved
+- id=924 net=461 name=spare[1] type=stf site=net:461:stem reason=structurally_unresolved
+- id=927 net=463 name=spare[2] type=str site=net:463:stem reason=structurally_unresolved
+- id=928 net=463 name=spare[2] type=stf site=net:463:stem reason=structurally_unresolved
+- id=931 net=465 name=spare[3] type=str site=net:465:stem reason=structurally_unresolved
+- id=932 net=465 name=spare[3] type=stf site=net:465:stem reason=structurally_unresolved
+- id=937 net=468 name=spare[0] type=str site=net:468:stem reason=structurally_unresolved
+- id=938 net=468 name=spare[0] type=stf site=net:468:stem reason=structurally_unresolved
+- id=941 net=470 name=spare[1] type=str site=net:470:stem reason=structurally_unresolved
+- id=942 net=470 name=spare[1] type=stf site=net:470:stem reason=structurally_unresolved
+- id=945 net=472 name=spare[2] type=str site=net:472:stem reason=structurally_unresolved
+- id=946 net=472 name=spare[2] type=stf site=net:472:stem reason=structurally_unresolved
+- id=949 net=474 name=spare[3] type=str site=net:474:stem reason=structurally_unresolved
+- id=950 net=474 name=spare[3] type=stf site=net:474:stem reason=structurally_unresolved
+- id=955 net=477 name=spare[0] type=str site=net:477:stem reason=structurally_unresolved
+- id=956 net=477 name=spare[0] type=stf site=net:477:stem reason=structurally_unresolved
+- id=959 net=479 name=spare[1] type=str site=net:479:stem reason=structurally_unresolved
+- id=960 net=479 name=spare[1] type=stf site=net:479:stem reason=structurally_unresolved
+- id=963 net=481 name=spare[2] type=str site=net:481:stem reason=structurally_unresolved
+- id=964 net=481 name=spare[2] type=stf site=net:481:stem reason=structurally_unresolved
+- id=967 net=483 name=scan_out_3 type=str site=net:483:stem reason=structurally_unresolved
+- id=968 net=483 name=scan_out_3 type=stf site=net:483:stem reason=structurally_unresolved
+- id=973 net=486 name=spare[0] type=str site=net:486:stem reason=structurally_unresolved
+- id=974 net=486 name=spare[0] type=stf site=net:486:stem reason=structurally_unresolved
+- id=977 net=488 name=spare[1] type=str site=net:488:stem reason=structurally_unresolved
+- id=978 net=488 name=spare[1] type=stf site=net:488:stem reason=structurally_unresolved
+- id=981 net=490 name=spare[2] type=str site=net:490:stem reason=structurally_unresolved
+- id=982 net=490 name=spare[2] type=stf site=net:490:stem reason=structurally_unresolved
+- id=985 net=492 name=spare[3] type=str site=net:492:stem reason=structurally_unresolved
+- id=986 net=492 name=spare[3] type=stf site=net:492:stem reason=structurally_unresolved
+- id=991 net=495 name=spare[0] type=str site=net:495:stem reason=structurally_unresolved
+- id=992 net=495 name=spare[0] type=stf site=net:495:stem reason=structurally_unresolved
+- id=995 net=497 name=spare[1] type=str site=net:497:stem reason=structurally_unresolved
+- id=996 net=497 name=spare[1] type=stf site=net:497:stem reason=structurally_unresolved
+- id=999 net=499 name=spare[2] type=str site=net:499:stem reason=structurally_unresolved
+- id=1000 net=499 name=spare[2] type=stf site=net:499:stem reason=structurally_unresolved
+- id=1003 net=501 name=spare[3] type=str site=net:501:stem reason=structurally_unresolved
+- id=1004 net=501 name=spare[3] type=stf site=net:501:stem reason=structurally_unresolved
+- id=1009 net=504 name=spare[0] type=str site=net:504:stem reason=structurally_unresolved
+- id=1010 net=504 name=spare[0] type=stf site=net:504:stem reason=structurally_unresolved
+- id=1013 net=506 name=spare[1] type=str site=net:506:stem reason=structurally_unresolved
+- id=1014 net=506 name=spare[1] type=stf site=net:506:stem reason=structurally_unresolved
+- id=1017 net=508 name=spare[2] type=str site=net:508:stem reason=structurally_unresolved
+- id=1018 net=508 name=spare[2] type=stf site=net:508:stem reason=structurally_unresolved
+- id=1021 net=510 name=spare[3] type=str site=net:510:stem reason=structurally_unresolved
+- id=1022 net=510 name=spare[3] type=stf site=net:510:stem reason=structurally_unresolved
+- id=1037 net=518 name=spare_rdata type=str site=net:518:stem reason=structurally_unresolved
+- id=1038 net=518 name=spare_rdata type=stf site=net:518:stem reason=structurally_unresolved
+- id=1039 net=519 name=spare_rdata type=str site=net:519:stem reason=structurally_unresolved
+- id=1040 net=519 name=spare_rdata type=stf site=net:519:stem reason=structurally_unresolved
+- id=1041 net=520 name=spare_rdata type=str site=net:520:stem reason=structurally_unresolved
+- id=1042 net=520 name=spare_rdata type=stf site=net:520:stem reason=structurally_unresolved
+- id=1043 net=521 name=spare_rdata type=str site=net:521:stem reason=structurally_unresolved
+- id=1044 net=521 name=spare_rdata type=stf site=net:521:stem reason=structurally_unresolved
+- id=1047 net=523 name=spare_rdata type=str site=net:523:stem reason=structurally_unresolved
+- id=1048 net=523 name=spare_rdata type=stf site=net:523:stem reason=structurally_unresolved
+- id=1049 net=524 name=spare_rdata type=str site=net:524:stem reason=structurally_unresolved
+- id=1050 net=524 name=spare_rdata type=stf site=net:524:stem reason=structurally_unresolved
+- id=1051 net=525 name=spare_rdata type=str site=net:525:stem reason=structurally_unresolved
+- id=1052 net=525 name=spare_rdata type=stf site=net:525:stem reason=structurally_unresolved
+- id=1053 net=526 name=spare_rdata type=str site=net:526:stem reason=structurally_unresolved
+- id=1054 net=526 name=spare_rdata type=stf site=net:526:stem reason=structurally_unresolved
+- id=1055 net=527 name=spare_rdata type=str site=net:527:stem reason=structurally_unresolved
+- id=1056 net=527 name=spare_rdata type=stf site=net:527:stem reason=structurally_unresolved
+- id=1057 net=528 name=spare_rdata type=str site=net:528:stem reason=structurally_unresolved
+- id=1058 net=528 name=spare_rdata type=stf site=net:528:stem reason=structurally_unresolved
+- id=1059 net=529 name=spare_rdata type=str site=net:529:stem reason=structurally_unresolved
+- id=1060 net=529 name=spare_rdata type=stf site=net:529:stem reason=structurally_unresolved
+- id=1061 net=530 name=spare_rdata type=str site=net:530:stem reason=structurally_unresolved
+- id=1062 net=530 name=spare_rdata type=stf site=net:530:stem reason=structurally_unresolved
+- id=1063 net=531 name=spare_rdata type=str site=net:531:stem reason=structurally_unresolved
+- id=1064 net=531 name=spare_rdata type=stf site=net:531:stem reason=structurally_unresolved
+- id=1065 net=532 name=spare_rdata type=str site=net:532:stem reason=structurally_unresolved
+- id=1066 net=532 name=spare_rdata type=stf site=net:532:stem reason=structurally_unresolved
+- id=1067 net=533 name=spare_rdata type=str site=net:533:stem reason=structurally_unresolved
+- id=1068 net=533 name=spare_rdata type=stf site=net:533:stem reason=structurally_unresolved
+- id=1069 net=534 name=spare_rdata type=str site=net:534:stem reason=structurally_unresolved
+- id=1070 net=534 name=spare_rdata type=stf site=net:534:stem reason=structurally_unresolved
+- id=1071 net=535 name=spare_rdata type=str site=net:535:stem reason=structurally_unresolved
+- id=1072 net=535 name=spare_rdata type=stf site=net:535:stem reason=structurally_unresolved
+- id=1073 net=536 name=spare_rdata type=str site=net:536:stem reason=structurally_unresolved
+- id=1074 net=536 name=spare_rdata type=stf site=net:536:stem reason=structurally_unresolved
+- id=1075 net=537 name=spare_rdata type=str site=net:537:stem reason=structurally_unresolved
+- id=1076 net=537 name=spare_rdata type=stf site=net:537:stem reason=structurally_unresolved
+- id=1077 net=538 name=spare_rdata type=str site=net:538:stem reason=structurally_unresolved
+- id=1078 net=538 name=spare_rdata type=stf site=net:538:stem reason=structurally_unresolved
+- id=1079 net=539 name=spare_rdata type=str site=net:539:stem reason=structurally_unresolved
+- id=1080 net=539 name=spare_rdata type=stf site=net:539:stem reason=structurally_unresolved
+- id=1081 net=540 name=spare_rdata type=str site=net:540:stem reason=structurally_unresolved
+- id=1082 net=540 name=spare_rdata type=stf site=net:540:stem reason=structurally_unresolved
+- id=1083 net=541 name=spare_rdata type=str site=net:541:stem reason=structurally_unresolved
+- id=1084 net=541 name=spare_rdata type=stf site=net:541:stem reason=structurally_unresolved
+- id=1085 net=542 name=spare_rdata type=str site=net:542:stem reason=structurally_unresolved
+- id=1086 net=542 name=spare_rdata type=stf site=net:542:stem reason=structurally_unresolved
+- id=1087 net=543 name=spare_rdata type=str site=net:543:stem reason=structurally_unresolved
+- id=1088 net=543 name=spare_rdata type=stf site=net:543:stem reason=structurally_unresolved
+- id=1089 net=544 name=spare_rdata type=str site=net:544:stem reason=structurally_unresolved
+- id=1090 net=544 name=spare_rdata type=stf site=net:544:stem reason=structurally_unresolved
+- id=1091 net=545 name=spare_rdata type=str site=net:545:stem reason=structurally_unresolved
+- id=1092 net=545 name=spare_rdata type=stf site=net:545:stem reason=structurally_unresolved
+- id=1093 net=546 name=spare_rdata type=str site=net:546:stem reason=structurally_unresolved
+- id=1094 net=546 name=spare_rdata type=stf site=net:546:stem reason=structurally_unresolved
+- id=1095 net=547 name=spare_rdata type=str site=net:547:stem reason=structurally_unresolved
+- id=1096 net=547 name=spare_rdata type=stf site=net:547:stem reason=structurally_unresolved
+- id=1097 net=548 name=spare_rdata type=str site=net:548:stem reason=structurally_unresolved
+- id=1098 net=548 name=spare_rdata type=stf site=net:548:stem reason=structurally_unresolved
+- id=1101 net=550 name=spare_rdata type=str site=net:550:stem reason=structurally_unresolved
+- id=1102 net=550 name=spare_rdata type=stf site=net:550:stem reason=structurally_unresolved
+- id=1103 net=551 name=spare[0] type=str site=net:551:stem reason=structurally_unresolved
+- id=1104 net=551 name=spare[0] type=stf site=net:551:stem reason=structurally_unresolved
+- id=1107 net=553 name=spare[1] type=str site=net:553:stem reason=structurally_unresolved
+- id=1108 net=553 name=spare[1] type=stf site=net:553:stem reason=structurally_unresolved
+- id=1111 net=555 name=spare[2] type=str site=net:555:stem reason=structurally_unresolved
+- id=1112 net=555 name=spare[2] type=stf site=net:555:stem reason=structurally_unresolved
+- id=1115 net=557 name=spare[3] type=str site=net:557:stem reason=structurally_unresolved
+- id=1116 net=557 name=spare[3] type=stf site=net:557:stem reason=structurally_unresolved
+- id=1121 net=560 name=spare[0] type=str site=net:560:stem reason=structurally_unresolved
+- id=1122 net=560 name=spare[0] type=stf site=net:560:stem reason=structurally_unresolved
+- id=1125 net=562 name=spare[1] type=str site=net:562:stem reason=structurally_unresolved
+- id=1126 net=562 name=spare[1] type=stf site=net:562:stem reason=structurally_unresolved
+- id=1129 net=564 name=spare[2] type=str site=net:564:stem reason=structurally_unresolved
+- id=1130 net=564 name=spare[2] type=stf site=net:564:stem reason=structurally_unresolved
+- id=1133 net=566 name=spare[3] type=str site=net:566:stem reason=structurally_unresolved
+- id=1134 net=566 name=spare[3] type=stf site=net:566:stem reason=structurally_unresolved
+- id=1139 net=569 name=spare[0] type=str site=net:569:stem reason=structurally_unresolved
+- id=1140 net=569 name=spare[0] type=stf site=net:569:stem reason=structurally_unresolved
+- id=1143 net=571 name=spare[1] type=str site=net:571:stem reason=structurally_unresolved
+- id=1144 net=571 name=spare[1] type=stf site=net:571:stem reason=structurally_unresolved
+- id=1151 net=575 name=spare[2] type=str site=net:575:stem reason=structurally_unresolved
+- id=1152 net=575 name=spare[2] type=stf site=net:575:stem reason=structurally_unresolved
+- id=1155 net=577 name=spare[3] type=str site=net:577:stem reason=structurally_unresolved
+- id=1156 net=577 name=spare[3] type=stf site=net:577:stem reason=structurally_unresolved
+- id=1161 net=580 name=spare[0] type=str site=net:580:stem reason=structurally_unresolved
+- id=1162 net=580 name=spare[0] type=stf site=net:580:stem reason=structurally_unresolved
+- id=1165 net=582 name=spare[1] type=str site=net:582:stem reason=structurally_unresolved
+- id=1166 net=582 name=spare[1] type=stf site=net:582:stem reason=structurally_unresolved
+- id=1169 net=584 name=spare[2] type=str site=net:584:stem reason=structurally_unresolved
+- id=1170 net=584 name=spare[2] type=stf site=net:584:stem reason=structurally_unresolved
+- id=1173 net=586 name=spare[3] type=str site=net:586:stem reason=structurally_unresolved
+- id=1174 net=586 name=spare[3] type=stf site=net:586:stem reason=structurally_unresolved

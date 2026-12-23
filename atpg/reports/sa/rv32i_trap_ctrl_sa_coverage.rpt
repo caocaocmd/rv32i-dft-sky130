@@ -1,0 +1,55 @@
+faultflow coverage report for rv32i_trap_ctrl
+fault_model:         stuck_at
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    3020
+structural_eligible: 2158
+denominator:         2157
+detected:            2155
+undetected:          2
+redundant:           1
+collapsed:           76
+excluded_blackbox:   0
+excluded_clock:      196
+excluded_reset:      200
+excluded_scan:       390
+excluded_scan_internal:382
+excluded_scan_chain:8
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 0
+fault_coverage_%:    99.861
+test_coverage_%:     99.907
+coverage_percent:    99.907
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        100
+atpg_seconds:        0.259
+fault_sim_seconds:   6.165
+total_sim_seconds:   7.802
+atpg_terminal:       MAX_ROUNDS
+atpg_rounds:         20
+atpg_sat:            134
+atpg_unsat:          1
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       40
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          True
+
+coverage gap by reason:
+  collapsed: 76
+  excluded: 1176
+  never_attempted: 2
+  proven_redundant: 1
+
+undetected faults:
+- id=723 net=363 name=$abc$561$new_n554 type=sa0 site=net:363:stem reason=never_attempted
+- id=2119 net=363 name=$abc$561$new_n554 type=sa0 site=net:363:branch:$abc$561$blif$561$112:D1 reason=never_attempted

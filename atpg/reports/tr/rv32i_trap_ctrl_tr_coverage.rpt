@@ -1,0 +1,52 @@
+faultflow coverage report for rv32i_trap_ctrl
+fault_model:         transition
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    3020
+structural_eligible: 2234
+denominator:         1343
+detected:            1343
+undetected:          0
+redundant:           891
+collapsed:           0
+excluded_blackbox:   0
+excluded_clock:      196
+excluded_reset:      200
+excluded_scan:       390
+excluded_scan_internal:382
+excluded_scan_chain:8
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 0
+fault_coverage_%:    60.116
+test_coverage_%:     100.000
+coverage_percent:    100.000
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        46
+atpg_seconds:        3.355
+fault_sim_seconds:   4.986
+total_sim_seconds:   14.693
+atpg_terminal:       COMPLETE
+atpg_rounds:         1
+atpg_sat:            22
+atpg_unsat:          891
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       7
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          False
+
+coverage gap by reason:
+  collapsed: 0
+  excluded: 1176
+  proven_redundant: 891
+
+undetected faults:

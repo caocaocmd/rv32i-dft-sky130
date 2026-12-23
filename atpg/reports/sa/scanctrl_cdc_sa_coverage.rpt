@@ -1,0 +1,52 @@
+faultflow coverage report for scanctrl_cdc
+fault_model:         stuck_at
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    1014
+structural_eligible: 575
+denominator:         553
+detected:            553
+undetected:          0
+redundant:           22
+collapsed:           169
+excluded_blackbox:   0
+excluded_clock:      70
+excluded_reset:      74
+excluded_scan:       126
+excluded_scan_internal:122
+excluded_scan_chain:4
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 0
+fault_coverage_%:    96.174
+test_coverage_%:     100.000
+coverage_percent:    100.000
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        55
+atpg_seconds:        0.140
+fault_sim_seconds:   1.592
+total_sim_seconds:   2.280
+atpg_terminal:       COMPLETE
+atpg_rounds:         1
+atpg_sat:            57
+atpg_unsat:          22
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       0
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          True
+
+coverage gap by reason:
+  collapsed: 169
+  excluded: 396
+  proven_redundant: 22
+
+undetected faults:

@@ -1,0 +1,52 @@
+faultflow coverage report for bisr2_core
+fault_model:         stuck_at
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    22020
+structural_eligible: 11791
+denominator:         11614
+detected:            11614
+undetected:          0
+redundant:           177
+collapsed:           5515
+excluded_blackbox:   0
+excluded_clock:      1208
+excluded_reset:      1092
+excluded_scan:       2414
+excluded_scan_internal:2398
+excluded_scan_chain:16
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 0
+fault_coverage_%:    98.499
+test_coverage_%:     100.000
+coverage_percent:    100.000
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        675
+atpg_seconds:        60.922
+fault_sim_seconds:   521.685
+total_sim_seconds:   613.292
+atpg_terminal:       COMPLETE
+atpg_rounds:         1
+atpg_sat:            1311
+atpg_unsat:          177
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       0
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          True
+
+coverage gap by reason:
+  collapsed: 5515
+  excluded: 7128
+  proven_redundant: 177
+
+undetected faults:

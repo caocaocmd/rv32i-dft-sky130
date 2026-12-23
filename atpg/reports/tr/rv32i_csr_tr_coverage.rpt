@@ -1,0 +1,360 @@
+faultflow coverage report for rv32i_csr
+fault_model:         transition
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    12936
+structural_eligible: 10598
+denominator:         4315
+detected:            4008
+undetected:          307
+redundant:           6283
+collapsed:           0
+excluded_blackbox:   0
+excluded_clock:      584
+excluded_reset:      588
+excluded_scan:       1166
+excluded_scan_internal:1150
+excluded_scan_chain:16
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 307
+fault_coverage_%:    37.818
+test_coverage_%:     92.885
+coverage_percent:    92.885
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        463
+atpg_seconds:        428.397
+fault_sim_seconds:   845.489
+total_sim_seconds:   1511.346
+atpg_terminal:       MAX_ROUNDS
+atpg_rounds:         5
+atpg_sat:            2044
+atpg_unsat:          6283
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       1290
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          False
+
+coverage gap by reason:
+  collapsed: 0
+  excluded: 3504
+  proven_redundant: 6283
+  structurally_unresolved: 307
+
+undetected faults:
+- id=377 net=188 name=mtvec_q type=str site=net:188:stem reason=structurally_unresolved
+- id=378 net=188 name=mtvec_q type=stf site=net:188:stem reason=structurally_unresolved
+- id=379 net=189 name=mtvec_q type=str site=net:189:stem reason=structurally_unresolved
+- id=380 net=189 name=mtvec_q type=stf site=net:189:stem reason=structurally_unresolved
+- id=381 net=190 name=mtvec_q type=str site=net:190:stem reason=structurally_unresolved
+- id=382 net=190 name=mtvec_q type=stf site=net:190:stem reason=structurally_unresolved
+- id=383 net=191 name=mtvec_q type=str site=net:191:stem reason=structurally_unresolved
+- id=384 net=191 name=mtvec_q type=stf site=net:191:stem reason=structurally_unresolved
+- id=385 net=192 name=mtvec_q type=str site=net:192:stem reason=structurally_unresolved
+- id=386 net=192 name=mtvec_q type=stf site=net:192:stem reason=structurally_unresolved
+- id=387 net=193 name=mtvec_q type=str site=net:193:stem reason=structurally_unresolved
+- id=388 net=193 name=mtvec_q type=stf site=net:193:stem reason=structurally_unresolved
+- id=389 net=194 name=mtvec_q type=str site=net:194:stem reason=structurally_unresolved
+- id=390 net=194 name=mtvec_q type=stf site=net:194:stem reason=structurally_unresolved
+- id=391 net=195 name=mtvec_q type=str site=net:195:stem reason=structurally_unresolved
+- id=392 net=195 name=mtvec_q type=stf site=net:195:stem reason=structurally_unresolved
+- id=393 net=196 name=mtvec_q type=str site=net:196:stem reason=structurally_unresolved
+- id=394 net=196 name=mtvec_q type=stf site=net:196:stem reason=structurally_unresolved
+- id=395 net=197 name=mtvec_q type=str site=net:197:stem reason=structurally_unresolved
+- id=396 net=197 name=mtvec_q type=stf site=net:197:stem reason=structurally_unresolved
+- id=397 net=198 name=mtvec_q type=str site=net:198:stem reason=structurally_unresolved
+- id=398 net=198 name=mtvec_q type=stf site=net:198:stem reason=structurally_unresolved
+- id=399 net=199 name=mtvec_q type=str site=net:199:stem reason=structurally_unresolved
+- id=400 net=199 name=mtvec_q type=stf site=net:199:stem reason=structurally_unresolved
+- id=401 net=200 name=mtvec_q type=str site=net:200:stem reason=structurally_unresolved
+- id=402 net=200 name=mtvec_q type=stf site=net:200:stem reason=structurally_unresolved
+- id=403 net=201 name=mtvec_q type=str site=net:201:stem reason=structurally_unresolved
+- id=404 net=201 name=mtvec_q type=stf site=net:201:stem reason=structurally_unresolved
+- id=405 net=202 name=mtvec_q type=str site=net:202:stem reason=structurally_unresolved
+- id=406 net=202 name=mtvec_q type=stf site=net:202:stem reason=structurally_unresolved
+- id=407 net=203 name=mtvec_q type=str site=net:203:stem reason=structurally_unresolved
+- id=408 net=203 name=mtvec_q type=stf site=net:203:stem reason=structurally_unresolved
+- id=409 net=204 name=mtvec_q type=str site=net:204:stem reason=structurally_unresolved
+- id=410 net=204 name=mtvec_q type=stf site=net:204:stem reason=structurally_unresolved
+- id=411 net=205 name=mtvec_q type=str site=net:205:stem reason=structurally_unresolved
+- id=412 net=205 name=mtvec_q type=stf site=net:205:stem reason=structurally_unresolved
+- id=413 net=206 name=mtvec_q type=str site=net:206:stem reason=structurally_unresolved
+- id=414 net=206 name=mtvec_q type=stf site=net:206:stem reason=structurally_unresolved
+- id=415 net=207 name=mtvec_q type=str site=net:207:stem reason=structurally_unresolved
+- id=416 net=207 name=mtvec_q type=stf site=net:207:stem reason=structurally_unresolved
+- id=417 net=208 name=mtvec_q type=str site=net:208:stem reason=structurally_unresolved
+- id=418 net=208 name=mtvec_q type=stf site=net:208:stem reason=structurally_unresolved
+- id=419 net=209 name=mtvec_q type=str site=net:209:stem reason=structurally_unresolved
+- id=420 net=209 name=mtvec_q type=stf site=net:209:stem reason=structurally_unresolved
+- id=421 net=210 name=mtvec_q type=str site=net:210:stem reason=structurally_unresolved
+- id=422 net=210 name=mtvec_q type=stf site=net:210:stem reason=structurally_unresolved
+- id=423 net=211 name=mtvec_q type=str site=net:211:stem reason=structurally_unresolved
+- id=424 net=211 name=mtvec_q type=stf site=net:211:stem reason=structurally_unresolved
+- id=425 net=212 name=mtvec_q type=str site=net:212:stem reason=structurally_unresolved
+- id=426 net=212 name=mtvec_q type=stf site=net:212:stem reason=structurally_unresolved
+- id=427 net=213 name=mtvec_q type=str site=net:213:stem reason=structurally_unresolved
+- id=428 net=213 name=mtvec_q type=stf site=net:213:stem reason=structurally_unresolved
+- id=429 net=214 name=mtvec_q type=str site=net:214:stem reason=structurally_unresolved
+- id=430 net=214 name=mtvec_q type=stf site=net:214:stem reason=structurally_unresolved
+- id=431 net=215 name=mtvec_q type=str site=net:215:stem reason=structurally_unresolved
+- id=432 net=215 name=mtvec_q type=stf site=net:215:stem reason=structurally_unresolved
+- id=433 net=216 name=mtvec_q type=str site=net:216:stem reason=structurally_unresolved
+- id=434 net=216 name=mtvec_q type=stf site=net:216:stem reason=structurally_unresolved
+- id=435 net=217 name=mtvec_q type=str site=net:217:stem reason=structurally_unresolved
+- id=436 net=217 name=mtvec_q type=stf site=net:217:stem reason=structurally_unresolved
+- id=439 net=219 name=mepc_q type=str site=net:219:stem reason=structurally_unresolved
+- id=440 net=219 name=mepc_q type=stf site=net:219:stem reason=structurally_unresolved
+- id=441 net=220 name=mepc_q type=str site=net:220:stem reason=structurally_unresolved
+- id=442 net=220 name=mepc_q type=stf site=net:220:stem reason=structurally_unresolved
+- id=443 net=221 name=mepc_q type=str site=net:221:stem reason=structurally_unresolved
+- id=444 net=221 name=mepc_q type=stf site=net:221:stem reason=structurally_unresolved
+- id=445 net=222 name=mepc_q type=str site=net:222:stem reason=structurally_unresolved
+- id=446 net=222 name=mepc_q type=stf site=net:222:stem reason=structurally_unresolved
+- id=447 net=223 name=mepc_q type=str site=net:223:stem reason=structurally_unresolved
+- id=448 net=223 name=mepc_q type=stf site=net:223:stem reason=structurally_unresolved
+- id=449 net=224 name=mepc_q type=str site=net:224:stem reason=structurally_unresolved
+- id=450 net=224 name=mepc_q type=stf site=net:224:stem reason=structurally_unresolved
+- id=451 net=225 name=mepc_q type=str site=net:225:stem reason=structurally_unresolved
+- id=452 net=225 name=mepc_q type=stf site=net:225:stem reason=structurally_unresolved
+- id=453 net=226 name=mepc_q type=str site=net:226:stem reason=structurally_unresolved
+- id=454 net=226 name=mepc_q type=stf site=net:226:stem reason=structurally_unresolved
+- id=455 net=227 name=mepc_q type=str site=net:227:stem reason=structurally_unresolved
+- id=456 net=227 name=mepc_q type=stf site=net:227:stem reason=structurally_unresolved
+- id=457 net=228 name=mepc_q type=str site=net:228:stem reason=structurally_unresolved
+- id=458 net=228 name=mepc_q type=stf site=net:228:stem reason=structurally_unresolved
+- id=459 net=229 name=mepc_q type=str site=net:229:stem reason=structurally_unresolved
+- id=460 net=229 name=mepc_q type=stf site=net:229:stem reason=structurally_unresolved
+- id=461 net=230 name=mepc_q type=str site=net:230:stem reason=structurally_unresolved
+- id=462 net=230 name=mepc_q type=stf site=net:230:stem reason=structurally_unresolved
+- id=463 net=231 name=mepc_q type=str site=net:231:stem reason=structurally_unresolved
+- id=464 net=231 name=mepc_q type=stf site=net:231:stem reason=structurally_unresolved
+- id=465 net=232 name=mepc_q type=str site=net:232:stem reason=structurally_unresolved
+- id=466 net=232 name=mepc_q type=stf site=net:232:stem reason=structurally_unresolved
+- id=467 net=233 name=mepc_q type=str site=net:233:stem reason=structurally_unresolved
+- id=468 net=233 name=mepc_q type=stf site=net:233:stem reason=structurally_unresolved
+- id=469 net=234 name=mepc_q type=str site=net:234:stem reason=structurally_unresolved
+- id=470 net=234 name=mepc_q type=stf site=net:234:stem reason=structurally_unresolved
+- id=471 net=235 name=mepc_q type=str site=net:235:stem reason=structurally_unresolved
+- id=472 net=235 name=mepc_q type=stf site=net:235:stem reason=structurally_unresolved
+- id=473 net=236 name=mepc_q type=str site=net:236:stem reason=structurally_unresolved
+- id=474 net=236 name=mepc_q type=stf site=net:236:stem reason=structurally_unresolved
+- id=475 net=237 name=mepc_q type=str site=net:237:stem reason=structurally_unresolved
+- id=476 net=237 name=mepc_q type=stf site=net:237:stem reason=structurally_unresolved
+- id=477 net=238 name=mepc_q type=str site=net:238:stem reason=structurally_unresolved
+- id=478 net=238 name=mepc_q type=stf site=net:238:stem reason=structurally_unresolved
+- id=479 net=239 name=mepc_q type=str site=net:239:stem reason=structurally_unresolved
+- id=480 net=239 name=mepc_q type=stf site=net:239:stem reason=structurally_unresolved
+- id=481 net=240 name=mepc_q type=str site=net:240:stem reason=structurally_unresolved
+- id=482 net=240 name=mepc_q type=stf site=net:240:stem reason=structurally_unresolved
+- id=483 net=241 name=mepc_q type=str site=net:241:stem reason=structurally_unresolved
+- id=484 net=241 name=mepc_q type=stf site=net:241:stem reason=structurally_unresolved
+- id=485 net=242 name=mepc_q type=str site=net:242:stem reason=structurally_unresolved
+- id=486 net=242 name=mepc_q type=stf site=net:242:stem reason=structurally_unresolved
+- id=487 net=243 name=mepc_q type=str site=net:243:stem reason=structurally_unresolved
+- id=488 net=243 name=mepc_q type=stf site=net:243:stem reason=structurally_unresolved
+- id=489 net=244 name=mepc_q type=str site=net:244:stem reason=structurally_unresolved
+- id=490 net=244 name=mepc_q type=stf site=net:244:stem reason=structurally_unresolved
+- id=491 net=245 name=mepc_q type=str site=net:245:stem reason=structurally_unresolved
+- id=492 net=245 name=mepc_q type=stf site=net:245:stem reason=structurally_unresolved
+- id=493 net=246 name=mepc_q type=str site=net:246:stem reason=structurally_unresolved
+- id=494 net=246 name=mepc_q type=stf site=net:246:stem reason=structurally_unresolved
+- id=495 net=247 name=mepc_q type=str site=net:247:stem reason=structurally_unresolved
+- id=496 net=247 name=mepc_q type=stf site=net:247:stem reason=structurally_unresolved
+- id=497 net=248 name=mepc_q type=str site=net:248:stem reason=structurally_unresolved
+- id=498 net=248 name=mepc_q type=stf site=net:248:stem reason=structurally_unresolved
+- id=531 net=265 name=mtval_q type=str site=net:265:stem reason=structurally_unresolved
+- id=532 net=265 name=mtval_q type=stf site=net:265:stem reason=structurally_unresolved
+- id=549 net=274 name=mcause_q type=str site=net:274:stem reason=structurally_unresolved
+- id=550 net=274 name=mcause_q type=stf site=net:274:stem reason=structurally_unresolved
+- id=559 net=279 name=mcause_q type=str site=net:279:stem reason=structurally_unresolved
+- id=560 net=279 name=mcause_q type=stf site=net:279:stem reason=structurally_unresolved
+- id=569 net=284 name=mcause_q type=str site=net:284:stem reason=structurally_unresolved
+- id=570 net=284 name=mcause_q type=stf site=net:284:stem reason=structurally_unresolved
+- id=581 net=290 name=mcause_q type=str site=net:290:stem reason=structurally_unresolved
+- id=582 net=290 name=mcause_q type=stf site=net:290:stem reason=structurally_unresolved
+- id=593 net=296 name=mcause_q type=str site=net:296:stem reason=structurally_unresolved
+- id=594 net=296 name=mcause_q type=stf site=net:296:stem reason=structurally_unresolved
+- id=603 net=301 name=mcause_q type=str site=net:301:stem reason=structurally_unresolved
+- id=604 net=301 name=mcause_q type=stf site=net:301:stem reason=structurally_unresolved
+- id=613 net=306 name=mcause_q type=str site=net:306:stem reason=structurally_unresolved
+- id=614 net=306 name=mcause_q type=stf site=net:306:stem reason=structurally_unresolved
+- id=625 net=312 name=mcause_q type=str site=net:312:stem reason=structurally_unresolved
+- id=626 net=312 name=mcause_q type=stf site=net:312:stem reason=structurally_unresolved
+- id=635 net=317 name=mcause_q type=str site=net:317:stem reason=structurally_unresolved
+- id=636 net=317 name=mcause_q type=stf site=net:317:stem reason=structurally_unresolved
+- id=645 net=322 name=mcause_q type=str site=net:322:stem reason=structurally_unresolved
+- id=646 net=322 name=mcause_q type=stf site=net:322:stem reason=structurally_unresolved
+- id=655 net=327 name=mcause_q type=str site=net:327:stem reason=structurally_unresolved
+- id=656 net=327 name=mcause_q type=stf site=net:327:stem reason=structurally_unresolved
+- id=667 net=333 name=mcause_q type=str site=net:333:stem reason=structurally_unresolved
+- id=668 net=333 name=mcause_q type=stf site=net:333:stem reason=structurally_unresolved
+- id=677 net=338 name=mcause_q type=str site=net:338:stem reason=structurally_unresolved
+- id=678 net=338 name=mcause_q type=stf site=net:338:stem reason=structurally_unresolved
+- id=687 net=343 name=mcause_q type=str site=net:343:stem reason=structurally_unresolved
+- id=688 net=343 name=mcause_q type=stf site=net:343:stem reason=structurally_unresolved
+- id=703 net=351 name=mcause_q type=str site=net:351:stem reason=structurally_unresolved
+- id=704 net=351 name=mcause_q type=stf site=net:351:stem reason=structurally_unresolved
+- id=713 net=356 name=mcause_q type=str site=net:356:stem reason=structurally_unresolved
+- id=714 net=356 name=mcause_q type=stf site=net:356:stem reason=structurally_unresolved
+- id=723 net=361 name=mcause_q type=str site=net:361:stem reason=structurally_unresolved
+- id=724 net=361 name=mcause_q type=stf site=net:361:stem reason=structurally_unresolved
+- id=737 net=368 name=mcause_q type=str site=net:368:stem reason=structurally_unresolved
+- id=738 net=368 name=mcause_q type=stf site=net:368:stem reason=structurally_unresolved
+- id=747 net=373 name=mcause_q type=str site=net:373:stem reason=structurally_unresolved
+- id=748 net=373 name=mcause_q type=stf site=net:373:stem reason=structurally_unresolved
+- id=757 net=378 name=mcause_q type=str site=net:378:stem reason=structurally_unresolved
+- id=758 net=378 name=mcause_q type=stf site=net:378:stem reason=structurally_unresolved
+- id=767 net=383 name=mcause_q type=str site=net:383:stem reason=structurally_unresolved
+- id=768 net=383 name=mcause_q type=stf site=net:383:stem reason=structurally_unresolved
+- id=779 net=389 name=mcause_q type=str site=net:389:stem reason=structurally_unresolved
+- id=780 net=389 name=mcause_q type=stf site=net:389:stem reason=structurally_unresolved
+- id=789 net=394 name=mcause_q type=str site=net:394:stem reason=structurally_unresolved
+- id=790 net=394 name=mcause_q type=stf site=net:394:stem reason=structurally_unresolved
+- id=799 net=399 name=mcause_q type=str site=net:399:stem reason=structurally_unresolved
+- id=800 net=399 name=mcause_q type=stf site=net:399:stem reason=structurally_unresolved
+- id=811 net=405 name=mcause_q type=str site=net:405:stem reason=structurally_unresolved
+- id=812 net=405 name=mcause_q type=stf site=net:405:stem reason=structurally_unresolved
+- id=821 net=410 name=mcause_q type=str site=net:410:stem reason=structurally_unresolved
+- id=822 net=410 name=mcause_q type=stf site=net:410:stem reason=structurally_unresolved
+- id=831 net=415 name=mcause_q type=str site=net:415:stem reason=structurally_unresolved
+- id=832 net=415 name=mcause_q type=stf site=net:415:stem reason=structurally_unresolved
+- id=857 net=428 name=mtval_q type=str site=net:428:stem reason=structurally_unresolved
+- id=858 net=428 name=mtval_q type=stf site=net:428:stem reason=structurally_unresolved
+- id=867 net=433 name=mtval_q type=str site=net:433:stem reason=structurally_unresolved
+- id=868 net=433 name=mtval_q type=stf site=net:433:stem reason=structurally_unresolved
+- id=877 net=438 name=mtval_q type=str site=net:438:stem reason=structurally_unresolved
+- id=878 net=438 name=mtval_q type=stf site=net:438:stem reason=structurally_unresolved
+- id=889 net=444 name=mtval_q type=str site=net:444:stem reason=structurally_unresolved
+- id=890 net=444 name=mtval_q type=stf site=net:444:stem reason=structurally_unresolved
+- id=897 net=448 name=mtval_q type=str site=net:448:stem reason=structurally_unresolved
+- id=898 net=448 name=mtval_q type=stf site=net:448:stem reason=structurally_unresolved
+- id=905 net=452 name=mtval_q type=str site=net:452:stem reason=structurally_unresolved
+- id=906 net=452 name=mtval_q type=stf site=net:452:stem reason=structurally_unresolved
+- id=923 net=461 name=mtval_q type=str site=net:461:stem reason=structurally_unresolved
+- id=924 net=461 name=mtval_q type=stf site=net:461:stem reason=structurally_unresolved
+- id=931 net=465 name=mtval_q type=str site=net:465:stem reason=structurally_unresolved
+- id=932 net=465 name=mtval_q type=stf site=net:465:stem reason=structurally_unresolved
+- id=939 net=469 name=mtval_q type=str site=net:469:stem reason=structurally_unresolved
+- id=940 net=469 name=mtval_q type=stf site=net:469:stem reason=structurally_unresolved
+- id=951 net=475 name=mtval_q type=str site=net:475:stem reason=structurally_unresolved
+- id=952 net=475 name=mtval_q type=stf site=net:475:stem reason=structurally_unresolved
+- id=959 net=479 name=mtval_q type=str site=net:479:stem reason=structurally_unresolved
+- id=960 net=479 name=mtval_q type=stf site=net:479:stem reason=structurally_unresolved
+- id=967 net=483 name=mtval_q type=str site=net:483:stem reason=structurally_unresolved
+- id=968 net=483 name=mtval_q type=stf site=net:483:stem reason=structurally_unresolved
+- id=975 net=487 name=mtval_q type=str site=net:487:stem reason=structurally_unresolved
+- id=976 net=487 name=mtval_q type=stf site=net:487:stem reason=structurally_unresolved
+- id=987 net=493 name=mtval_q type=str site=net:493:stem reason=structurally_unresolved
+- id=988 net=493 name=mtval_q type=stf site=net:493:stem reason=structurally_unresolved
+- id=995 net=497 name=mtval_q type=str site=net:497:stem reason=structurally_unresolved
+- id=996 net=497 name=mtval_q type=stf site=net:497:stem reason=structurally_unresolved
+- id=1003 net=501 name=mtval_q type=str site=net:501:stem reason=structurally_unresolved
+- id=1004 net=501 name=mtval_q type=stf site=net:501:stem reason=structurally_unresolved
+- id=1009 net=504 name=mcause_q type=str site=net:504:stem reason=structurally_unresolved
+- id=1010 net=504 name=mcause_q type=stf site=net:504:stem reason=structurally_unresolved
+- id=1015 net=507 name=mtval_q type=str site=net:507:stem reason=structurally_unresolved
+- id=1016 net=507 name=mtval_q type=stf site=net:507:stem reason=structurally_unresolved
+- id=1023 net=511 name=mtval_q type=str site=net:511:stem reason=structurally_unresolved
+- id=1024 net=511 name=mtval_q type=stf site=net:511:stem reason=structurally_unresolved
+- id=1031 net=515 name=mtval_q type=str site=net:515:stem reason=structurally_unresolved
+- id=1032 net=515 name=mtval_q type=stf site=net:515:stem reason=structurally_unresolved
+- id=1041 net=520 name=mtval_q type=str site=net:520:stem reason=structurally_unresolved
+- id=1042 net=520 name=mtval_q type=stf site=net:520:stem reason=structurally_unresolved
+- id=1049 net=524 name=mtval_q type=str site=net:524:stem reason=structurally_unresolved
+- id=1050 net=524 name=mtval_q type=stf site=net:524:stem reason=structurally_unresolved
+- id=1057 net=528 name=mtval_q type=str site=net:528:stem reason=structurally_unresolved
+- id=1058 net=528 name=mtval_q type=stf site=net:528:stem reason=structurally_unresolved
+- id=1065 net=532 name=mtval_q type=str site=net:532:stem reason=structurally_unresolved
+- id=1066 net=532 name=mtval_q type=stf site=net:532:stem reason=structurally_unresolved
+- id=1075 net=537 name=mtval_q type=str site=net:537:stem reason=structurally_unresolved
+- id=1076 net=537 name=mtval_q type=stf site=net:537:stem reason=structurally_unresolved
+- id=1083 net=541 name=mtval_q type=str site=net:541:stem reason=structurally_unresolved
+- id=1084 net=541 name=mtval_q type=stf site=net:541:stem reason=structurally_unresolved
+- id=1091 net=545 name=mtval_q type=str site=net:545:stem reason=structurally_unresolved
+- id=1092 net=545 name=mtval_q type=stf site=net:545:stem reason=structurally_unresolved
+- id=1103 net=551 name=mtval_q type=str site=net:551:stem reason=structurally_unresolved
+- id=1104 net=551 name=mtval_q type=stf site=net:551:stem reason=structurally_unresolved
+- id=1111 net=555 name=mtval_q type=str site=net:555:stem reason=structurally_unresolved
+- id=1112 net=555 name=mtval_q type=stf site=net:555:stem reason=structurally_unresolved
+- id=1119 net=559 name=mtval_q type=str site=net:559:stem reason=structurally_unresolved
+- id=1120 net=559 name=mtval_q type=stf site=net:559:stem reason=structurally_unresolved
+- id=1133 net=566 name=mscratch_q type=str site=net:566:stem reason=structurally_unresolved
+- id=1134 net=566 name=mscratch_q type=stf site=net:566:stem reason=structurally_unresolved
+- id=1139 net=569 name=mtval_q type=str site=net:569:stem reason=structurally_unresolved
+- id=1140 net=569 name=mtval_q type=stf site=net:569:stem reason=structurally_unresolved
+- id=1713 net=856 name=mcause_q type=str site=net:856:stem reason=structurally_unresolved
+- id=1714 net=856 name=mcause_q type=stf site=net:856:stem reason=structurally_unresolved
+- id=1753 net=876 name=mscratch_q type=str site=net:876:stem reason=structurally_unresolved
+- id=1754 net=876 name=mscratch_q type=stf site=net:876:stem reason=structurally_unresolved
+- id=1976 net=987 name=mstatus_mpie type=stf site=net:987:stem reason=structurally_unresolved
+- id=2477 net=1238 name=mscratch_q type=str site=net:1238:stem reason=structurally_unresolved
+- id=2478 net=1238 name=mscratch_q type=stf site=net:1238:stem reason=structurally_unresolved
+- id=2493 net=1246 name=mscratch_q type=str site=net:1246:stem reason=structurally_unresolved
+- id=2494 net=1246 name=mscratch_q type=stf site=net:1246:stem reason=structurally_unresolved
+- id=2531 net=1265 name=mscratch_q type=str site=net:1265:stem reason=structurally_unresolved
+- id=2532 net=1265 name=mscratch_q type=stf site=net:1265:stem reason=structurally_unresolved
+- id=2635 net=1317 name=mscratch_q type=str site=net:1317:stem reason=structurally_unresolved
+- id=2636 net=1317 name=mscratch_q type=stf site=net:1317:stem reason=structurally_unresolved
+- id=2657 net=1328 name=mcause_q type=str site=net:1328:stem reason=structurally_unresolved
+- id=2658 net=1328 name=mcause_q type=stf site=net:1328:stem reason=structurally_unresolved
+- id=2663 net=1331 name=mscratch_q type=str site=net:1331:stem reason=structurally_unresolved
+- id=2664 net=1331 name=mscratch_q type=stf site=net:1331:stem reason=structurally_unresolved
+- id=2681 net=1340 name=mscratch_q type=str site=net:1340:stem reason=structurally_unresolved
+- id=2682 net=1340 name=mscratch_q type=stf site=net:1340:stem reason=structurally_unresolved
+- id=2719 net=1359 name=mscratch_q type=str site=net:1359:stem reason=structurally_unresolved
+- id=2720 net=1359 name=mscratch_q type=stf site=net:1359:stem reason=structurally_unresolved
+- id=2739 net=1369 name=mscratch_q type=str site=net:1369:stem reason=structurally_unresolved
+- id=2740 net=1369 name=mscratch_q type=stf site=net:1369:stem reason=structurally_unresolved
+- id=2761 net=1380 name=mscratch_q type=str site=net:1380:stem reason=structurally_unresolved
+- id=2762 net=1380 name=mscratch_q type=stf site=net:1380:stem reason=structurally_unresolved
+- id=2791 net=1395 name=mscratch_q type=str site=net:1395:stem reason=structurally_unresolved
+- id=2792 net=1395 name=mscratch_q type=stf site=net:1395:stem reason=structurally_unresolved
+- id=2817 net=1408 name=mscratch_q type=str site=net:1408:stem reason=structurally_unresolved
+- id=2818 net=1408 name=mscratch_q type=stf site=net:1408:stem reason=structurally_unresolved
+- id=2835 net=1417 name=mscratch_q type=str site=net:1417:stem reason=structurally_unresolved
+- id=2836 net=1417 name=mscratch_q type=stf site=net:1417:stem reason=structurally_unresolved
+- id=2853 net=1426 name=mscratch_q type=str site=net:1426:stem reason=structurally_unresolved
+- id=2854 net=1426 name=mscratch_q type=stf site=net:1426:stem reason=structurally_unresolved
+- id=2881 net=1440 name=mscratch_q type=str site=net:1440:stem reason=structurally_unresolved
+- id=2882 net=1440 name=mscratch_q type=stf site=net:1440:stem reason=structurally_unresolved
+- id=2897 net=1448 name=mscratch_q type=str site=net:1448:stem reason=structurally_unresolved
+- id=2898 net=1448 name=mscratch_q type=stf site=net:1448:stem reason=structurally_unresolved
+- id=2923 net=1461 name=mscratch_q type=str site=net:1461:stem reason=structurally_unresolved
+- id=2924 net=1461 name=mscratch_q type=stf site=net:1461:stem reason=structurally_unresolved
+- id=2941 net=1470 name=mscratch_q type=str site=net:1470:stem reason=structurally_unresolved
+- id=2942 net=1470 name=mscratch_q type=stf site=net:1470:stem reason=structurally_unresolved
+- id=2961 net=1480 name=mscratch_q type=str site=net:1480:stem reason=structurally_unresolved
+- id=2962 net=1480 name=mscratch_q type=stf site=net:1480:stem reason=structurally_unresolved
+- id=2975 net=1487 name=mscratch_q type=str site=net:1487:stem reason=structurally_unresolved
+- id=2976 net=1487 name=mscratch_q type=stf site=net:1487:stem reason=structurally_unresolved
+- id=3005 net=1502 name=mscratch_q type=str site=net:1502:stem reason=structurally_unresolved
+- id=3006 net=1502 name=mscratch_q type=stf site=net:1502:stem reason=structurally_unresolved
+- id=3021 net=1510 name=mscratch_q type=str site=net:1510:stem reason=structurally_unresolved
+- id=3022 net=1510 name=mscratch_q type=stf site=net:1510:stem reason=structurally_unresolved
+- id=3041 net=1520 name=mscratch_q type=str site=net:1520:stem reason=structurally_unresolved
+- id=3042 net=1520 name=mscratch_q type=stf site=net:1520:stem reason=structurally_unresolved
+- id=3073 net=1536 name=mscratch_q type=str site=net:1536:stem reason=structurally_unresolved
+- id=3074 net=1536 name=mscratch_q type=stf site=net:1536:stem reason=structurally_unresolved
+- id=3091 net=1545 name=mscratch_q type=str site=net:1545:stem reason=structurally_unresolved
+- id=3092 net=1545 name=mscratch_q type=stf site=net:1545:stem reason=structurally_unresolved
+- id=3113 net=1556 name=mscratch_q type=str site=net:1556:stem reason=structurally_unresolved
+- id=3114 net=1556 name=mscratch_q type=stf site=net:1556:stem reason=structurally_unresolved
+- id=3131 net=1565 name=mscratch_q type=str site=net:1565:stem reason=structurally_unresolved
+- id=3132 net=1565 name=mscratch_q type=stf site=net:1565:stem reason=structurally_unresolved
+- id=3151 net=1575 name=mscratch_q type=str site=net:1575:stem reason=structurally_unresolved
+- id=3152 net=1575 name=mscratch_q type=stf site=net:1575:stem reason=structurally_unresolved
+- id=3171 net=1585 name=mscratch_q type=str site=net:1585:stem reason=structurally_unresolved
+- id=3172 net=1585 name=mscratch_q type=stf site=net:1585:stem reason=structurally_unresolved
+- id=3189 net=1594 name=mcause_q type=str site=net:1594:stem reason=structurally_unresolved
+- id=3190 net=1594 name=mcause_q type=stf site=net:1594:stem reason=structurally_unresolved
+- id=3193 net=1596 name=mscratch_q type=str site=net:1596:stem reason=structurally_unresolved
+- id=3194 net=1596 name=mscratch_q type=stf site=net:1596:stem reason=structurally_unresolved

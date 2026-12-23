@@ -1,0 +1,746 @@
+[
+  {
+    "load_seqs": {
+      "0": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": false,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": true,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        true,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    "capture_pi_values": {
+      "tms": false,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": false,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        false,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": true,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": true,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        false,
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    "capture_pi_values": {
+      "tms": false,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": true,
+      "shift_ir": false,
+      "state": false,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        true,
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "capture_pi_values": {
+      "tms": false,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": false,
+      "test_reset": false,
+      "update_dr": true,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        false,
+        false,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    "capture_pi_values": {
+      "tms": false,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": true,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        true,
+        false,
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "capture_pi_values": {
+      "tms": false,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": true,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": true
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        false,
+        false,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    "capture_pi_values": {
+      "tms": false,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": true,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        true,
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": false,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": false,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    "capture_pi_values": {
+      "tms": false,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": true,
+      "state": true,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        true,
+        false,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": true,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": false,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        true,
+        true,
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": true,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        true,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": true,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": true,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        true,
+        false,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": true,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": true
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        false,
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": false,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        true,
+        false,
+        false,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    "capture_pi_values": {
+      "tms": false,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": false,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        true,
+        true,
+        false,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "capture_pi_values": {
+      "tms": false,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": false,
+      "test_reset": true,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        false,
+        false,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    "capture_pi_values": {
+      "tms": false,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": true,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        true,
+        true,
+        false,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": false,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": true,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    "capture_pi_values": {
+      "tms": false,
+      "trst_n": true,
+      "capture_dr": true,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": true,
+      "test_reset": false,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        true,
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "load_seqs": {
+      "0": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "capture_pi_values": {
+      "tms": true,
+      "trst_n": true,
+      "capture_dr": false,
+      "capture_ir": false,
+      "run_idle": false,
+      "shift_dr": false,
+      "shift_ir": false,
+      "state": false,
+      "test_reset": true,
+      "update_dr": false,
+      "update_ir": false
+    },
+    "expected_unload": {
+      "0": [
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  }
+]

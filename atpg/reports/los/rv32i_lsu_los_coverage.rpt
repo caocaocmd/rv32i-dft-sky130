@@ -1,0 +1,52 @@
+faultflow coverage report for rv32i_lsu
+fault_model:         transition
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    5234
+structural_eligible: 4066
+denominator:         2689
+detected:            2689
+undetected:          0
+redundant:           1377
+collapsed:           0
+excluded_blackbox:   0
+excluded_clock:      290
+excluded_reset:      300
+excluded_scan:       578
+excluded_scan_internal:570
+excluded_scan_chain:8
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 0
+fault_coverage_%:    66.134
+test_coverage_%:     100.000
+coverage_percent:    100.000
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        255
+atpg_seconds:        11.976
+fault_sim_seconds:   39.012
+total_sim_seconds:   85.576
+atpg_terminal:       COMPLETE
+atpg_rounds:         1
+atpg_sat:            272
+atpg_unsat:          1377
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       0
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          False
+
+coverage gap by reason:
+  collapsed: 0
+  excluded: 1746
+  proven_redundant: 1377
+
+undetected faults:

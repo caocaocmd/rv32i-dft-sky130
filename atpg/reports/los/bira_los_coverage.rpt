@@ -1,0 +1,52 @@
+faultflow coverage report for bira
+fault_model:         transition
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    2338
+structural_eligible: 1964
+denominator:         1602
+detected:            1602
+undetected:          0
+redundant:           362
+collapsed:           0
+excluded_blackbox:   0
+excluded_clock:      114
+excluded_reset:      36
+excluded_scan:       224
+excluded_scan_internal:216
+excluded_scan_chain:8
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 0
+fault_coverage_%:    81.568
+test_coverage_%:     100.000
+coverage_percent:    100.000
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        125
+atpg_seconds:        2.761
+fault_sim_seconds:   6.319
+total_sim_seconds:   13.361
+atpg_terminal:       COMPLETE
+atpg_rounds:         1
+atpg_sat:            148
+atpg_unsat:          362
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       2
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          False
+
+coverage gap by reason:
+  collapsed: 0
+  excluded: 598
+  proven_redundant: 362
+
+undetected faults:

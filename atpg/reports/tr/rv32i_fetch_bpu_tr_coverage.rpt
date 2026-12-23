@@ -1,0 +1,117 @@
+faultflow coverage report for rv32i_fetch_bpu
+fault_model:         transition
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    6010
+structural_eligible: 3982
+denominator:         2740
+detected:            2676
+undetected:          64
+redundant:           1242
+collapsed:           0
+excluded_blackbox:   0
+excluded_clock:      506
+excluded_reset:      512
+excluded_scan:       1010
+excluded_scan_internal:994
+excluded_scan_chain:16
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 64
+fault_coverage_%:    67.202
+test_coverage_%:     97.664
+coverage_percent:    97.664
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        414
+atpg_seconds:        16.247
+fault_sim_seconds:   77.767
+total_sim_seconds:   143.584
+atpg_terminal:       COMPLETE
+atpg_rounds:         1
+atpg_sat:            396
+atpg_unsat:          1306
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       9
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          False
+
+coverage gap by reason:
+  collapsed: 0
+  excluded: 3038
+  proven_redundant: 1242
+  structurally_unresolved: 64
+
+undetected faults:
+- id=531 net=267 name=redirect_saved_pc type=str site=net:267:stem reason=structurally_unresolved
+- id=532 net=267 name=redirect_saved_pc type=stf site=net:267:stem reason=structurally_unresolved
+- id=617 net=310 name=redirect_saved_pc type=str site=net:310:stem reason=structurally_unresolved
+- id=618 net=310 name=redirect_saved_pc type=stf site=net:310:stem reason=structurally_unresolved
+- id=631 net=317 name=redirect_saved_pc type=str site=net:317:stem reason=structurally_unresolved
+- id=632 net=317 name=redirect_saved_pc type=stf site=net:317:stem reason=structurally_unresolved
+- id=637 net=320 name=redirect_saved_pc type=str site=net:320:stem reason=structurally_unresolved
+- id=638 net=320 name=redirect_saved_pc type=stf site=net:320:stem reason=structurally_unresolved
+- id=647 net=325 name=redirect_saved_pc type=str site=net:325:stem reason=structurally_unresolved
+- id=648 net=325 name=redirect_saved_pc type=stf site=net:325:stem reason=structurally_unresolved
+- id=659 net=331 name=redirect_saved_pc type=str site=net:331:stem reason=structurally_unresolved
+- id=660 net=331 name=redirect_saved_pc type=stf site=net:331:stem reason=structurally_unresolved
+- id=669 net=336 name=redirect_saved_pc type=str site=net:336:stem reason=structurally_unresolved
+- id=670 net=336 name=redirect_saved_pc type=stf site=net:336:stem reason=structurally_unresolved
+- id=679 net=341 name=redirect_saved_pc type=str site=net:341:stem reason=structurally_unresolved
+- id=680 net=341 name=redirect_saved_pc type=stf site=net:341:stem reason=structurally_unresolved
+- id=691 net=347 name=redirect_saved_pc type=str site=net:347:stem reason=structurally_unresolved
+- id=692 net=347 name=redirect_saved_pc type=stf site=net:347:stem reason=structurally_unresolved
+- id=703 net=353 name=redirect_saved_pc type=str site=net:353:stem reason=structurally_unresolved
+- id=704 net=353 name=redirect_saved_pc type=stf site=net:353:stem reason=structurally_unresolved
+- id=711 net=357 name=redirect_saved_pc type=str site=net:357:stem reason=structurally_unresolved
+- id=712 net=357 name=redirect_saved_pc type=stf site=net:357:stem reason=structurally_unresolved
+- id=723 net=363 name=redirect_saved_pc type=str site=net:363:stem reason=structurally_unresolved
+- id=724 net=363 name=redirect_saved_pc type=stf site=net:363:stem reason=structurally_unresolved
+- id=729 net=366 name=redirect_saved_pc type=str site=net:366:stem reason=structurally_unresolved
+- id=730 net=366 name=redirect_saved_pc type=stf site=net:366:stem reason=structurally_unresolved
+- id=741 net=372 name=redirect_saved_pc type=str site=net:372:stem reason=structurally_unresolved
+- id=742 net=372 name=redirect_saved_pc type=stf site=net:372:stem reason=structurally_unresolved
+- id=751 net=377 name=redirect_saved_pc type=str site=net:377:stem reason=structurally_unresolved
+- id=752 net=377 name=redirect_saved_pc type=stf site=net:377:stem reason=structurally_unresolved
+- id=765 net=384 name=redirect_saved_pc type=str site=net:384:stem reason=structurally_unresolved
+- id=766 net=384 name=redirect_saved_pc type=stf site=net:384:stem reason=structurally_unresolved
+- id=771 net=387 name=redirect_saved_pc type=str site=net:387:stem reason=structurally_unresolved
+- id=772 net=387 name=redirect_saved_pc type=stf site=net:387:stem reason=structurally_unresolved
+- id=781 net=392 name=redirect_saved_pc type=str site=net:392:stem reason=structurally_unresolved
+- id=782 net=392 name=redirect_saved_pc type=stf site=net:392:stem reason=structurally_unresolved
+- id=795 net=399 name=redirect_saved_pc type=str site=net:399:stem reason=structurally_unresolved
+- id=796 net=399 name=redirect_saved_pc type=stf site=net:399:stem reason=structurally_unresolved
+- id=807 net=405 name=redirect_saved_pc type=str site=net:405:stem reason=structurally_unresolved
+- id=808 net=405 name=redirect_saved_pc type=stf site=net:405:stem reason=structurally_unresolved
+- id=815 net=409 name=redirect_saved_pc type=str site=net:409:stem reason=structurally_unresolved
+- id=816 net=409 name=redirect_saved_pc type=stf site=net:409:stem reason=structurally_unresolved
+- id=825 net=414 name=redirect_saved_pc type=str site=net:414:stem reason=structurally_unresolved
+- id=826 net=414 name=redirect_saved_pc type=stf site=net:414:stem reason=structurally_unresolved
+- id=831 net=417 name=redirect_saved_pc type=str site=net:417:stem reason=structurally_unresolved
+- id=832 net=417 name=redirect_saved_pc type=stf site=net:417:stem reason=structurally_unresolved
+- id=841 net=422 name=redirect_saved_pc type=str site=net:422:stem reason=structurally_unresolved
+- id=842 net=422 name=redirect_saved_pc type=stf site=net:422:stem reason=structurally_unresolved
+- id=855 net=429 name=redirect_saved_pc type=str site=net:429:stem reason=structurally_unresolved
+- id=856 net=429 name=redirect_saved_pc type=stf site=net:429:stem reason=structurally_unresolved
+- id=861 net=432 name=redirect_saved_pc type=str site=net:432:stem reason=structurally_unresolved
+- id=862 net=432 name=redirect_saved_pc type=stf site=net:432:stem reason=structurally_unresolved
+- id=871 net=437 name=redirect_saved_pc type=str site=net:437:stem reason=structurally_unresolved
+- id=872 net=437 name=redirect_saved_pc type=stf site=net:437:stem reason=structurally_unresolved
+- id=883 net=443 name=redirect_saved_pc type=str site=net:443:stem reason=structurally_unresolved
+- id=884 net=443 name=redirect_saved_pc type=stf site=net:443:stem reason=structurally_unresolved
+- id=893 net=448 name=redirect_saved_pc type=str site=net:448:stem reason=structurally_unresolved
+- id=894 net=448 name=redirect_saved_pc type=stf site=net:448:stem reason=structurally_unresolved
+- id=907 net=455 name=redirect_saved_pc type=str site=net:455:stem reason=structurally_unresolved
+- id=908 net=455 name=redirect_saved_pc type=stf site=net:455:stem reason=structurally_unresolved
+- id=915 net=459 name=redirect_saved_pc type=str site=net:459:stem reason=structurally_unresolved
+- id=916 net=459 name=redirect_saved_pc type=stf site=net:459:stem reason=structurally_unresolved
+- id=1571 net=787 name=redirect_saved_pc type=str site=net:787:stem reason=structurally_unresolved
+- id=1572 net=787 name=redirect_saved_pc type=stf site=net:787:stem reason=structurally_unresolved

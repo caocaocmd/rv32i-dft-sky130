@@ -1,0 +1,54 @@
+faultflow coverage report for scanctrl_cdc
+fault_model:         transition
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    1014
+structural_eligible: 672
+denominator:         513
+detected:            512
+undetected:          1
+redundant:           159
+collapsed:           0
+excluded_blackbox:   0
+excluded_clock:      70
+excluded_reset:      74
+excluded_scan:       126
+excluded_scan_internal:122
+excluded_scan_chain:4
+excluded_cross_domain:72
+excluded_wbr_decoupled:0
+protocol_unresolved: 1
+fault_coverage_%:    76.190
+test_coverage_%:     99.805
+coverage_percent:    99.805
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        77
+atpg_seconds:        0.565
+fault_sim_seconds:   2.759
+total_sim_seconds:   4.911
+atpg_terminal:       COMPLETE
+atpg_rounds:         1
+atpg_sat:            74
+atpg_unsat:          160
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       0
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          False
+
+coverage gap by reason:
+  collapsed: 0
+  excluded: 468
+  proven_redundant: 159
+  structurally_unresolved: 1
+
+undetected faults:
+- id=134 net=67 name=start_d type=stf site=net:67:stem reason=structurally_unresolved

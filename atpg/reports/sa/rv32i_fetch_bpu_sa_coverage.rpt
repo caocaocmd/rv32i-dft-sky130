@@ -1,0 +1,52 @@
+faultflow coverage report for rv32i_fetch_bpu
+fault_model:         stuck_at
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    6010
+structural_eligible: 3698
+denominator:         3665
+detected:            3665
+undetected:          0
+redundant:           33
+collapsed:           284
+excluded_blackbox:   0
+excluded_clock:      506
+excluded_reset:      512
+excluded_scan:       1010
+excluded_scan_internal:994
+excluded_scan_chain:16
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 0
+fault_coverage_%:    99.108
+test_coverage_%:     100.000
+coverage_percent:    100.000
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        175
+atpg_seconds:        0.689
+fault_sim_seconds:   12.991
+total_sim_seconds:   15.935
+atpg_terminal:       COMPLETE
+atpg_rounds:         1
+atpg_sat:            184
+atpg_unsat:          33
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       0
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          True
+
+coverage gap by reason:
+  collapsed: 284
+  excluded: 3038
+  proven_redundant: 33
+
+undetected faults:

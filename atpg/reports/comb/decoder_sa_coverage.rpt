@@ -1,0 +1,49 @@
+faultflow coverage report for decoder
+fault_model:         stuck_at
+
+total_raw_faults:    578
+structural_eligible: 466
+denominator:         465
+detected:            465
+undetected:          0
+redundant:           1
+collapsed:           112
+excluded_blackbox:   0
+excluded_clock:      0
+excluded_reset:      0
+excluded_scan:       0
+excluded_scan_internal:0
+excluded_scan_chain:0
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 0
+fault_coverage_%:    99.785
+test_coverage_%:     100.000
+coverage_percent:    100.000
+
+run:
+vector_source:       compacted_native_sat_atpg
+vector_count:        66
+atpg_seconds:        0.087
+fault_sim_seconds:   0.709
+total_sim_seconds:   1.345
+atpg_terminal:       COMPLETE
+atpg_rounds:         1
+atpg_sat:            61
+atpg_unsat:          1
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       0
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          True
+
+coverage gap by reason:
+  collapsed: 112
+  excluded: 0
+  proven_redundant: 1
+
+undetected faults:

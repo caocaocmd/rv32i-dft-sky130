@@ -1,0 +1,177 @@
+faultflow coverage report for fail_table
+fault_model:         transition
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    6692
+structural_eligible: 5644
+denominator:         1687
+detected:            1563
+undetected:          124
+redundant:           3957
+collapsed:           0
+excluded_blackbox:   0
+excluded_clock:      346
+excluded_reset:      12
+excluded_scan:       690
+excluded_scan_internal:682
+excluded_scan_chain:8
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 124
+fault_coverage_%:    27.693
+test_coverage_%:     92.650
+coverage_percent:    92.650
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        78
+atpg_seconds:        141.336
+fault_sim_seconds:   147.514
+total_sim_seconds:   333.296
+atpg_terminal:       MAX_ROUNDS
+atpg_rounds:         5
+atpg_sat:            739
+atpg_unsat:          3957
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       530
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          False
+
+coverage gap by reason:
+  collapsed: 0
+  excluded: 1738
+  proven_redundant: 3957
+  structurally_unresolved: 124
+
+undetected faults:
+- id=203 net=101 name=masks[2] type=str site=net:101:stem reason=structurally_unresolved
+- id=209 net=104 name=masks[3] type=str site=net:104:stem reason=structurally_unresolved
+- id=241 net=120 name=masks[0] type=str site=net:120:stem reason=structurally_unresolved
+- id=245 net=122 name=masks[1] type=str site=net:122:stem reason=structurally_unresolved
+- id=249 net=124 name=masks[2] type=str site=net:124:stem reason=structurally_unresolved
+- id=251 net=125 name=masks[3] type=str site=net:125:stem reason=structurally_unresolved
+- id=261 net=130 name=masks[0] type=str site=net:130:stem reason=structurally_unresolved
+- id=265 net=132 name=masks[1] type=str site=net:132:stem reason=structurally_unresolved
+- id=269 net=134 name=masks[2] type=str site=net:134:stem reason=structurally_unresolved
+- id=271 net=135 name=masks[3] type=str site=net:135:stem reason=structurally_unresolved
+- id=305 net=152 name=masks[0] type=str site=net:152:stem reason=structurally_unresolved
+- id=309 net=154 name=masks[1] type=str site=net:154:stem reason=structurally_unresolved
+- id=313 net=156 name=masks[2] type=str site=net:156:stem reason=structurally_unresolved
+- id=315 net=157 name=masks[3] type=str site=net:157:stem reason=structurally_unresolved
+- id=327 net=163 name=masks[0] type=str site=net:163:stem reason=structurally_unresolved
+- id=331 net=165 name=masks[1] type=str site=net:165:stem reason=structurally_unresolved
+- id=335 net=167 name=masks[2] type=str site=net:167:stem reason=structurally_unresolved
+- id=337 net=168 name=masks[3] type=str site=net:168:stem reason=structurally_unresolved
+- id=343 net=171 name=masks[0] type=str site=net:171:stem reason=structurally_unresolved
+- id=347 net=173 name=masks[1] type=str site=net:173:stem reason=structurally_unresolved
+- id=351 net=175 name=masks[2] type=str site=net:175:stem reason=structurally_unresolved
+- id=353 net=176 name=masks[3] type=str site=net:176:stem reason=structurally_unresolved
+- id=359 net=179 name=masks[0] type=str site=net:179:stem reason=structurally_unresolved
+- id=367 net=183 name=masks[1] type=str site=net:183:stem reason=structurally_unresolved
+- id=371 net=185 name=masks[2] type=str site=net:185:stem reason=structurally_unresolved
+- id=373 net=186 name=masks[3] type=str site=net:186:stem reason=structurally_unresolved
+- id=379 net=189 name=masks[0] type=str site=net:189:stem reason=structurally_unresolved
+- id=383 net=191 name=masks[1] type=str site=net:191:stem reason=structurally_unresolved
+- id=387 net=193 name=masks[2] type=str site=net:193:stem reason=structurally_unresolved
+- id=389 net=194 name=masks[3] type=str site=net:194:stem reason=structurally_unresolved
+- id=395 net=197 name=masks[0] type=str site=net:197:stem reason=structurally_unresolved
+- id=399 net=199 name=masks[1] type=str site=net:199:stem reason=structurally_unresolved
+- id=403 net=201 name=masks[2] type=str site=net:201:stem reason=structurally_unresolved
+- id=405 net=202 name=masks[3] type=str site=net:202:stem reason=structurally_unresolved
+- id=415 net=207 name=masks[0] type=str site=net:207:stem reason=structurally_unresolved
+- id=419 net=209 name=masks[1] type=str site=net:209:stem reason=structurally_unresolved
+- id=423 net=211 name=masks[2] type=str site=net:211:stem reason=structurally_unresolved
+- id=425 net=212 name=masks[3] type=str site=net:212:stem reason=structurally_unresolved
+- id=431 net=215 name=masks[0] type=str site=net:215:stem reason=structurally_unresolved
+- id=435 net=217 name=masks[1] type=str site=net:217:stem reason=structurally_unresolved
+- id=439 net=219 name=masks[2] type=str site=net:219:stem reason=structurally_unresolved
+- id=441 net=220 name=masks[3] type=str site=net:220:stem reason=structurally_unresolved
+- id=447 net=223 name=masks[0] type=str site=net:223:stem reason=structurally_unresolved
+- id=455 net=227 name=masks[1] type=str site=net:227:stem reason=structurally_unresolved
+- id=459 net=229 name=masks[2] type=str site=net:229:stem reason=structurally_unresolved
+- id=461 net=230 name=masks[3] type=str site=net:230:stem reason=structurally_unresolved
+- id=507 net=253 name=masks[0] type=str site=net:253:stem reason=structurally_unresolved
+- id=511 net=255 name=masks[1] type=str site=net:255:stem reason=structurally_unresolved
+- id=515 net=257 name=masks[2] type=str site=net:257:stem reason=structurally_unresolved
+- id=517 net=258 name=masks[3] type=str site=net:258:stem reason=structurally_unresolved
+- id=523 net=261 name=masks[0] type=str site=net:261:stem reason=structurally_unresolved
+- id=527 net=263 name=masks[1] type=str site=net:263:stem reason=structurally_unresolved
+- id=535 net=267 name=masks[2] type=str site=net:267:stem reason=structurally_unresolved
+- id=537 net=268 name=masks[3] type=str site=net:268:stem reason=structurally_unresolved
+- id=549 net=274 name=masks[0] type=str site=net:274:stem reason=structurally_unresolved
+- id=553 net=276 name=masks[1] type=str site=net:276:stem reason=structurally_unresolved
+- id=557 net=278 name=masks[2] type=str site=net:278:stem reason=structurally_unresolved
+- id=559 net=279 name=masks[3] type=str site=net:279:stem reason=structurally_unresolved
+- id=565 net=282 name=masks[0] type=str site=net:282:stem reason=structurally_unresolved
+- id=569 net=284 name=masks[1] type=str site=net:284:stem reason=structurally_unresolved
+- id=575 net=287 name=masks[2] type=str site=net:287:stem reason=structurally_unresolved
+- id=577 net=288 name=masks[3] type=str site=net:288:stem reason=structurally_unresolved
+- id=583 net=291 name=masks[0] type=str site=net:291:stem reason=structurally_unresolved
+- id=587 net=293 name=masks[1] type=str site=net:293:stem reason=structurally_unresolved
+- id=591 net=295 name=masks[2] type=str site=net:295:stem reason=structurally_unresolved
+- id=593 net=296 name=masks[3] type=str site=net:296:stem reason=structurally_unresolved
+- id=599 net=299 name=masks[0] type=str site=net:299:stem reason=structurally_unresolved
+- id=603 net=301 name=masks[1] type=str site=net:301:stem reason=structurally_unresolved
+- id=607 net=303 name=masks[2] type=str site=net:303:stem reason=structurally_unresolved
+- id=609 net=304 name=masks[3] type=str site=net:304:stem reason=structurally_unresolved
+- id=619 net=309 name=masks[0] type=str site=net:309:stem reason=structurally_unresolved
+- id=623 net=311 name=masks[1] type=str site=net:311:stem reason=structurally_unresolved
+- id=627 net=313 name=masks[2] type=str site=net:313:stem reason=structurally_unresolved
+- id=629 net=314 name=masks[3] type=str site=net:314:stem reason=structurally_unresolved
+- id=635 net=317 name=masks[0] type=str site=net:317:stem reason=structurally_unresolved
+- id=639 net=319 name=masks[1] type=str site=net:319:stem reason=structurally_unresolved
+- id=643 net=321 name=masks[2] type=str site=net:321:stem reason=structurally_unresolved
+- id=645 net=322 name=masks[3] type=str site=net:322:stem reason=structurally_unresolved
+- id=651 net=325 name=masks[0] type=str site=net:325:stem reason=structurally_unresolved
+- id=655 net=327 name=masks[1] type=str site=net:327:stem reason=structurally_unresolved
+- id=663 net=331 name=masks[2] type=str site=net:331:stem reason=structurally_unresolved
+- id=665 net=332 name=masks[3] type=str site=net:332:stem reason=structurally_unresolved
+- id=671 net=335 name=masks[0] type=str site=net:335:stem reason=structurally_unresolved
+- id=675 net=337 name=masks[1] type=str site=net:337:stem reason=structurally_unresolved
+- id=679 net=339 name=masks[2] type=str site=net:339:stem reason=structurally_unresolved
+- id=681 net=340 name=masks[3] type=str site=net:340:stem reason=structurally_unresolved
+- id=687 net=343 name=masks[0] type=str site=net:343:stem reason=structurally_unresolved
+- id=691 net=345 name=masks[1] type=str site=net:345:stem reason=structurally_unresolved
+- id=695 net=347 name=masks[2] type=str site=net:347:stem reason=structurally_unresolved
+- id=697 net=348 name=masks[3] type=str site=net:348:stem reason=structurally_unresolved
+- id=707 net=353 name=masks[0] type=str site=net:353:stem reason=structurally_unresolved
+- id=711 net=355 name=masks[1] type=str site=net:355:stem reason=structurally_unresolved
+- id=715 net=357 name=masks[2] type=str site=net:357:stem reason=structurally_unresolved
+- id=717 net=358 name=masks[3] type=str site=net:358:stem reason=structurally_unresolved
+- id=723 net=361 name=masks[0] type=str site=net:361:stem reason=structurally_unresolved
+- id=727 net=363 name=masks[1] type=str site=net:363:stem reason=structurally_unresolved
+- id=731 net=365 name=masks[2] type=str site=net:365:stem reason=structurally_unresolved
+- id=733 net=366 name=masks[3] type=str site=net:366:stem reason=structurally_unresolved
+- id=739 net=369 name=masks[0] type=str site=net:369:stem reason=structurally_unresolved
+- id=743 net=371 name=masks[1] type=str site=net:371:stem reason=structurally_unresolved
+- id=749 net=374 name=masks[2] type=str site=net:374:stem reason=structurally_unresolved
+- id=751 net=375 name=masks[3] type=str site=net:375:stem reason=structurally_unresolved
+- id=757 net=378 name=masks[0] type=str site=net:378:stem reason=structurally_unresolved
+- id=761 net=380 name=masks[1] type=str site=net:380:stem reason=structurally_unresolved
+- id=765 net=382 name=masks[2] type=str site=net:382:stem reason=structurally_unresolved
+- id=767 net=383 name=masks[3] type=str site=net:383:stem reason=structurally_unresolved
+- id=773 net=386 name=masks[0] type=str site=net:386:stem reason=structurally_unresolved
+- id=777 net=388 name=masks[1] type=str site=net:388:stem reason=structurally_unresolved
+- id=781 net=390 name=masks[2] type=str site=net:390:stem reason=structurally_unresolved
+- id=783 net=391 name=masks[3] type=str site=net:391:stem reason=structurally_unresolved
+- id=793 net=396 name=masks[0] type=str site=net:396:stem reason=structurally_unresolved
+- id=797 net=398 name=masks[1] type=str site=net:398:stem reason=structurally_unresolved
+- id=801 net=400 name=masks[2] type=str site=net:400:stem reason=structurally_unresolved
+- id=803 net=401 name=masks[3] type=str site=net:401:stem reason=structurally_unresolved
+- id=861 net=430 name=masks[0] type=str site=net:430:stem reason=structurally_unresolved
+- id=863 net=431 name=masks[1] type=str site=net:431:stem reason=structurally_unresolved
+- id=867 net=433 name=masks[0] type=str site=net:433:stem reason=structurally_unresolved
+- id=869 net=434 name=masks[1] type=str site=net:434:stem reason=structurally_unresolved
+- id=871 net=435 name=masks[2] type=str site=net:435:stem reason=structurally_unresolved
+- id=873 net=436 name=masks[3] type=str site=net:436:stem reason=structurally_unresolved
+- id=901 net=450 name=masks[0] type=str site=net:450:stem reason=structurally_unresolved
+- id=903 net=451 name=masks[1] type=str site=net:451:stem reason=structurally_unresolved
+- id=905 net=452 name=masks[2] type=str site=net:452:stem reason=structurally_unresolved
+- id=907 net=453 name=masks[3] type=str site=net:453:stem reason=structurally_unresolved

@@ -1,0 +1,52 @@
+faultflow coverage report for rv32i_csr
+fault_model:         transition
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    12936
+structural_eligible: 10598
+denominator:         6864
+detected:            6864
+undetected:          0
+redundant:           3734
+collapsed:           0
+excluded_blackbox:   0
+excluded_clock:      584
+excluded_reset:      588
+excluded_scan:       1166
+excluded_scan_internal:1150
+excluded_scan_chain:16
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 0
+fault_coverage_%:    64.767
+test_coverage_%:     100.000
+coverage_percent:    100.000
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        520
+atpg_seconds:        133.223
+fault_sim_seconds:   198.321
+total_sim_seconds:   526.592
+atpg_terminal:       COMPLETE
+atpg_rounds:         1
+atpg_sat:            661
+atpg_unsat:          3734
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       2
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          False
+
+coverage gap by reason:
+  collapsed: 0
+  excluded: 3504
+  proven_redundant: 3734
+
+undetected faults:

@@ -1,0 +1,38 @@
+[design]
+netlist   = rtl/soc/core/branch_unit.v
+top       = branch_unit
+cell_lib  = ${FAULTFLOW_HOME}/cells/sky130/sky130_fd_sc_hd.json
+liberty   = ${FAULTFLOW_HOME}/cells/sky130/sky130_fd_sc_hd__tt_025C_1v80.lib
+yosys_ver = 0.70+344
+
+[fault_model]
+model                = stuck_at
+collapsing           = true
+include_clock_faults = false
+include_reset_faults = false
+
+[simulation]
+unsupported_cells = fail
+verify            = false
+verify_tool       = iverilog
+verilog_models    = ${FAULTFLOW_HOME}/cells/sky130/sky130_fd_sc_hd.v
+sim_threads       = 6
+
+[atpg]
+tool                 = native
+mode                 = comb
+output               = patterns.test
+random_vectors       = 32
+random_stop_coverage = 85.0
+sat_conflict_limit   = 50000
+max_rounds           = 5
+sat_timeout_seconds  = 3
+compaction           = reverse
+cone_restrict        = true
+fault_drop_sat       = true
+workers              = 1
+preflight            = false
+
+[report]
+output    = coverage.rpt
+threshold = 95.0

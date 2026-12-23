@@ -1,0 +1,52 @@
+faultflow coverage report for bisr_word_router
+fault_model:         transition
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    6134
+structural_eligible: 5152
+denominator:         2102
+detected:            2102
+undetected:          0
+redundant:           3050
+collapsed:           0
+excluded_blackbox:   0
+excluded_clock:      326
+excluded_reset:      8
+excluded_scan:       648
+excluded_scan_internal:640
+excluded_scan_chain:8
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 0
+fault_coverage_%:    40.800
+test_coverage_%:     100.000
+coverage_percent:    100.000
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        149
+atpg_seconds:        31.989
+fault_sim_seconds:   26.512
+total_sim_seconds:   87.286
+atpg_terminal:       COMPLETE
+atpg_rounds:         1
+atpg_sat:            137
+atpg_unsat:          3050
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       0
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          False
+
+coverage gap by reason:
+  collapsed: 0
+  excluded: 1630
+  proven_redundant: 3050
+
+undetected faults:

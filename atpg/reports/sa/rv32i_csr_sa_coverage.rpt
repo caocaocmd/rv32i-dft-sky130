@@ -1,0 +1,66 @@
+faultflow coverage report for rv32i_csr
+fault_model:         stuck_at
+scan_mode:           true
+excluded_faults:     scan-cell-internal, scan-path-only (Q->SDI)
+
+
+total_raw_faults:    12936
+structural_eligible: 7833
+denominator:         7783
+detected:            7770
+undetected:          13
+redundant:           50
+collapsed:           2765
+excluded_blackbox:   0
+excluded_clock:      584
+excluded_reset:      588
+excluded_scan:       1166
+excluded_scan_internal:1150
+excluded_scan_chain:16
+excluded_cross_domain:0
+excluded_wbr_decoupled:0
+protocol_unresolved: 0
+fault_coverage_%:    99.196
+test_coverage_%:     99.833
+coverage_percent:    99.833
+
+run:
+vector_source:       compacted_scan_native_sat_atpg
+vector_count:        381
+atpg_seconds:        30.579
+fault_sim_seconds:   137.695
+total_sim_seconds:   177.102
+atpg_terminal:       MAX_ROUNDS
+atpg_rounds:         20
+atpg_sat:            871
+atpg_unsat:          50
+atpg_timeout:        0
+atpg_unknown:        0
+atpg_rejected:       262
+
+policy:
+unsupported_cells:   fail
+include_clock_faults:False
+include_reset_faults:False
+collapsing:          True
+
+coverage gap by reason:
+  collapsed: 2765
+  excluded: 3504
+  never_attempted: 13
+  proven_redundant: 50
+
+undetected faults:
+- id=5792 net=210 name=mtvec_q type=sa1 site=net:210:branch:$abc$6796$blif$6796$581:A1 reason=never_attempted
+- id=5810 net=213 name=mtvec_q type=sa1 site=net:213:branch:$abc$6796$blif$6796$619:C2 reason=never_attempted
+- id=5822 net=215 name=mtvec_q type=sa1 site=net:215:branch:$abc$6796$blif$6796$640:B2 reason=never_attempted
+- id=5950 net=237 name=mepc_q type=sa1 site=net:237:branch:$abc$6796$blif$6796$535:A reason=never_attempted
+- id=6398 net=274 name=mcause_q type=sa1 site=net:274:branch:$abc$6796$blif$6796$381:C2 reason=never_attempted
+- id=6758 net=333 name=mcause_q type=sa1 site=net:333:branch:$abc$6796$blif$6796$478:B2 reason=never_attempted
+- id=6970 net=351 name=mcause_q type=sa1 site=net:351:branch:$abc$6796$blif$6796$516:A1 reason=never_attempted
+- id=7090 net=373 name=mcause_q type=sa1 site=net:373:branch:$abc$6796$blif$6796$558:A reason=never_attempted
+- id=7656 net=507 name=mtval_q type=sa1 site=net:507:branch:$abc$6796$blif$6796$500:A1 reason=never_attempted
+- id=7692 net=532 name=mtval_q type=sa1 site=net:532:branch:$abc$6796$blif$6796$569:A reason=never_attempted
+- id=7914 net=569 name=mtval_q type=sa1 site=net:569:branch:$abc$6796$blif$6796$652:A1 reason=never_attempted
+- id=12156 net=1440 name=mscratch_q type=sa1 site=net:1440:branch:$abc$6796$blif$6796$492:B2 reason=never_attempted
+- id=12246 net=1536 name=mscratch_q type=sa1 site=net:1536:branch:$abc$6796$blif$6796$599:C2 reason=never_attempted

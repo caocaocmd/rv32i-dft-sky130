@@ -1,0 +1,16 @@
+output/
+.faultflow/
+atpg_work/
+build/
+obj_dir/
+*.sqlite
+*.db
+*.log
+*.vcd
+*.fst
+*.ghw
+*.vvp
+*.out
+__pycache__/
+*.pyc
+.DS_Store
